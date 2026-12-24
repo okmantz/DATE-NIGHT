@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check the photos</title>
+<style>
+body{margin:0;padding:14px 14px 110px;background:#141013;color:#f3ebe3;font:14px/1.4 system-ui,sans-serif}
+h1{font-size:1.3rem;margin:0 0 6px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:12px}
+button.p{padding:0;border:3px solid transparent;border-radius:12px;background:#1d181c;color:inherit;overflow:hidden;text-align:left;font:inherit}
+button.p img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+button.p span{display:block;padding:6px 8px;font-size:.75rem}
+button.p[aria-pressed=true]{border-color:#e08b82;opacity:.55}
+footer{position:fixed;left:0;right:0;bottom:0;background:#1d181c;padding:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+footer button,footer a{padding:11px 16px;border-radius:99px;border:0;background:#d8a48f;color:#2a1410;font:600 14px system-ui;text-decoration:none}
+</style>
+</head>
+<body>
+<h1>Check the photos</h1>
+<p>Tap any photo you do not like. Then copy the list, open the reject file, paste it in place of what is there and commit. The workflow fetches replacements by itself.</p>
+<div id="grid">Loading.</div>
+<footer><button id="copy">Copy reject list (<span id="n">0</span>)</button><a id="edit" target="_blank" rel="noopener">Open reject file</a></footer>
+<script>
+(function () {
+  var owner = location.hostname.split('.')[0], repo = location.pathname.split('/')[1] || 'DATE-NIGHT';
+  document.getElementById('edit').href = 'https://github.com/' + owner + '/' + repo + '/edit/main/data/photo-reject.json';
+  var picked = {};
+  function get(u, d) { return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : d; }).catch(function () { return d; }); }
+  Promise.all([get('data/photos.json', {}), get('data/queries.json', { ideas: {} }), get('data/photo-reject.json', [])]).then(function (r) {
+    var all = [];
+    r[2].forEach(function (u) { picked[u] = 1; });
+    Object.keys(r[0]).forEach(function (k) {
+      if (k !== '_pools') return all.push([r[1].ideas[k] || k, r[0][k]]);
+      Object.keys(r[0][k]).forEach(function (n) { r[0][k][n].forEach(function (e) { all.push(['Example: ' + n, e]); }); });
+    });
+    var grid = document.getElementById('grid');
+    grid.textContent = all.length ? '' : 'No saved photos yet. Run the "Get date photos" workflow first.';
+    all.forEach(function (a) {
+      var b = document.createElement('button'), img = document.createElement('img'), t = document.createElement('span');
+      b.className = 'p'; img.loading = 'lazy'; img.src = a[1].src; img.alt = ''; t.textContent = a[0];
+      b.append(img, t); b.setAttribute('aria-pressed', !!picked[a[1].uid]);
+      b.onclick = function () { if (picked[a[1].uid]) delete picked[a[1].uid]; else picked[a[1].uid] = 1; b.setAttribute('aria-pressed', !!picked[a[1].uid]); count(); };
+      grid.append(b);
+    });
+    count();
+  });
+  function count() { document.getElementById('n').textContent = Object.keys(picked).length; }
+  document.getElementById('copy').onclick = function () {
+    var text = JSON.stringify(Object.keys(picked), null, 1);
+    navigator.clipboard.writeText(text).then(function () { alert('Copied'); }, function () { prompt('Copy this', text); });
+  };
+})();
+</script>
+</body>
+</html>
