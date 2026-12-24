@@ -1,1 +1,1345 @@
-{}
+{
+ "u-gatsby": {
+  "src": "assets/photos/u-gatsby.webp",
+  "uid": "commons:106703005",
+  "by": "\u63ac\u8336, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Rosa_%27Garden_Party%27_at_Ishida_Rose_Garden_in_Odate,_Akita,_Japan.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "1a3070f0e0e8b190"
+ },
+ "u-regency": {
+  "src": "assets/photos/u-regency.webp",
+  "uid": "commons:2217164",
+  "by": "Jeremy Keith from Brighton &amp; Hove, United Kingdom, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tea_and_scones_2.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e0e4cc8c99aae671"
+ },
+ "u-western": {
+  "src": "assets/photos/u-western.webp",
+  "uid": "commons:8226081",
+  "by": "U.S. Navy photo by Airman Zachary Pierce, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:US_Navy_051221-N-2532P-030_Executive_Director_of_the_Ronald_Reagan_Presidential_Library,_Duke_Blackwood,_right,_explains_the_history_of_a_pair_of_boots_and_cowboy_hat_worn_by_President_Ronald_Reagan.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "163c6c2c7c3c5022"
+ },
+ "u-greek": {
+  "src": "assets/photos/u-greek.webp",
+  "uid": "commons:16836777",
+  "by": "Nikodem Nijaki, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "781032333274626"
+ },
+ "u-awards": {
+  "src": "assets/photos/u-awards.webp",
+  "uid": "commons:80752542",
+  "by": "Lubomir Haltmar, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Andrea_Morricone,_Nicolas_Haltmar_on_the_red_carpet_Film_Festival_Zlin_2018_Award_Premiere_of_72_Hours_in_Bangkok.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "26b0b2a1643e3002"
+ },
+ "u-museum": {
+  "src": "assets/photos/u-museum.webp",
+  "uid": "commons:78397612",
+  "by": "Michal Klajban, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Christchurch_Art_Gallery,_Christchurch,_New_Zealand.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "1f27672f2f2ea486"
+ },
+ "u-strangers": {
+  "src": "assets/photos/u-strangers.webp",
+  "uid": "commons:181114931",
+  "by": "Mahagonipuu, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Coupled_electric_and_diesel_Stadler_FLIRT_trains_at_P%C3%A4%C3%A4sk%C3%BCla_station.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "fedef3defcd040c4"
+ },
+ "f-sunrise": {
+  "src": "assets/photos/f-sunrise.webp",
+  "uid": "commons:59397082",
+  "by": "Ibrahim El-Mezayen, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Couple_Watching_Sunrise_-_Saint_Catherine.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "ddf970343949fc80"
+ },
+ "f-meteor": {
+  "src": "assets/photos/f-meteor.webp",
+  "uid": "commons:36571772",
+  "by": "Wikimedia Commons, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Astronomy;_a_meteor_shower_in_the_night_sky._Mezzotint._Wellcome_V0024753.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "5717d1d09191943"
+ },
+ "f-public-art": {
+  "src": "assets/photos/f-public-art.webp",
+  "uid": "commons:170629554",
+  "by": "Rob Purvis, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Egg_sculpture_in_public_park,_Amble_-_geograph.org.uk_-_7950722.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "a73cdb9b8d97f2f6"
+ },
+ "f-gallery-night": {
+  "src": "assets/photos/f-gallery-night.webp",
+  "uid": "commons:154124688",
+  "by": "Chris Olszewski, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Opening_plaque_Queensland_Art_Gallery,_2024.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "7d5d6d7171753171"
+ },
+ "f-fountain": {
+  "src": "assets/photos/f-fountain.webp",
+  "uid": "commons:70763661",
+  "by": "BFS Man from Webster, TX, USA, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Coins_in_the_Fountain_(4609365081).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "344a0c9051892242"
+ },
+ "f-bridge": {
+  "src": "assets/photos/f-bridge.webp",
+  "uid": "commons:61646594",
+  "by": "Scott Webb scottwebb, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wedding_couple_on_a_footbridge_(Unsplash).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b1385848efe62e2"
+ },
+ "f-kite": {
+  "src": "assets/photos/f-kite.webp",
+  "uid": "commons:137138407",
+  "by": "Kritzolina, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kite_flying_over_Pasing_04.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f0e0e0ccccf0f8f0"
+ },
+ "f-drive-random": {
+  "src": "assets/photos/f-drive-random.webp",
+  "uid": "commons:132036759",
+  "by": "Billy McCrorie, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Road_to_Swinston_Drive,_Culzean_Country_Park_-_geograph.org.uk_-_4779541.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "63a7860505252312"
+ },
+ "f-kindness": {
+  "src": "assets/photos/f-kindness.webp",
+  "uid": "commons:63669949",
+  "by": "Phil Roeder from Des Moines, IA, USA, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sticky_Note_Therapy_(31135998640)_(cropped1).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "faeb6d7cbebf76f3"
+ },
+ "f-church-concert": {
+  "src": "assets/photos/f-church-concert.webp",
+  "uid": "commons:131924693",
+  "by": "Gerda Arendt, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Casals_Forum,_Arensky_string_quartet_encore.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "9e9f96a6e77322c2"
+ },
+ "f-trivia-home": {
+  "src": "assets/photos/f-trivia-home.webp",
+  "uid": "commons:3430587",
+  "by": "Peter Drier, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Laughing_couple.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "6c6959d9d3d3d2f8"
+ },
+ "f-mixtape": {
+  "src": "assets/photos/f-mixtape.webp",
+  "uid": "commons:193569364",
+  "by": "Shixart1985, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Friends_enjoy_music_on_a_cozy_couch.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "67e7e6ecec2c38f0"
+ },
+ "f-comic": {
+  "src": "assets/photos/f-comic.webp",
+  "uid": "commons:101986841",
+  "by": "Uriel Torres Casillas, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Aracely_Quispe_ingeniera_peruana.tif",
+  "from": "Wikimedia Commons",
+  "hash": "1e1c1e9a499e4d69"
+ },
+ "f-meditate": {
+  "src": "assets/photos/f-meditate.webp",
+  "uid": "commons:100199119",
+  "by": "Nikhil More, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Devotees_Meditation.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3038246661227262"
+ },
+ "x-chocolate": {
+  "src": "assets/photos/x-chocolate.webp",
+  "uid": "commons:24213588",
+  "by": "Jason Hollinger, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Homemade_chocolate_truffles_(4503995283).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8e8f0e2b33139b1c"
+ },
+ "x-soap": {
+  "src": "assets/photos/x-soap.webp",
+  "uid": "commons:90085224",
+  "by": "Malene Thyssen, simplified by HLHJ, CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8818343074989821"
+ },
+ "x-tiedye": {
+  "src": "assets/photos/x-tiedye.webp",
+  "uid": "commons:35227917",
+  "by": "Steven Falconer from Niagara Falls, Canada, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tie_dye_T-shirts.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "464534bcb8989c16"
+ },
+ "x-rocket": {
+  "src": "assets/photos/x-rocket.webp",
+  "uid": "commons:113540691",
+  "by": "Adbh266, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:ISRO_rocket_launcher_model.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b031a892d695a0e1"
+ },
+ "x-magnet": {
+  "src": "assets/photos/x-magnet.webp",
+  "uid": "commons:86494624",
+  "by": "Marian.kabele, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Dopravn%C3%AD_zna%C4%8Dka_vytahovan%C3%A1_z_vody_%C5%99eky_pomoc%C3%AD_siln%C3%A9ho_magnetu_pro_magnet_fishing.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e0e0e6c6c0c8c0c0"
+ },
+ "x-disposable": {
+  "src": "assets/photos/x-disposable.webp",
+  "uid": "commons:45127498",
+  "by": "free photos, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Konica_Film_In_24%2B3_disposable_camera_(8383917048).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "fce62717372bfefe"
+ },
+ "x-lockpick": {
+  "src": "assets/photos/x-lockpick.webp",
+  "uid": "commons:89481647",
+  "by": "Bich Tran, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Closeup-photography-of-white-gate-with-brass-colored-padlock-846288.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "eceeebccccc5cdcd"
+ },
+ "h-sushi": {
+  "src": "assets/photos/h-sushi.webp",
+  "uid": "commons:14662333",
+  "by": "bandita, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Roll_sushi_making.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "bc78a80e1e18bdc5"
+ },
+ "h-ramen": {
+  "src": "assets/photos/h-ramen.webp",
+  "uid": "commons:42939076",
+  "by": "Douglas Perkins, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bowl_of_miso_ramen.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3369686a6252d092"
+ },
+ "h-affogato": {
+  "src": "assets/photos/h-affogato.webp",
+  "uid": "commons:185232325",
+  "by": "Andy Li, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Affogato_with_Amarretti_Biscotti_-_Tavola_Di_Famiglia_2026-02-27.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "5b33294573f2f2e6"
+ },
+ "h-popcorn": {
+  "src": "assets/photos/h-popcorn.webp",
+  "uid": "commons:196498137",
+  "by": "Shixart1985, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Enjoying_pizza_and_popcorn_during_a_cozy_movie_night_at_home_with_family.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c8e9e8c8c88d9594"
+ },
+ "h-slow": {
+  "src": "assets/photos/h-slow.webp",
+  "uid": "commons:118219166",
+  "by": "Gareth Williams, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Rome_Trastevere_-_May_2015_-_Dancing_Couple_Candid.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c9c931766e74d297"
+ },
+ "h-time": {
+  "src": "assets/photos/h-time.webp",
+  "uid": "commons:174405899",
+  "by": "Chris Light, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Time_capsule_9220.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "bccdf9f17173774f"
+ },
+ "h-origami": {
+  "src": "assets/photos/h-origami.webp",
+  "uid": "commons:3244373",
+  "by": "Laitche, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cranes_made_by_Origami_paper.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "fcf6b49cdcf0f0e0"
+ },
+ "h-dancevid": {
+  "src": "assets/photos/h-dancevid.webp",
+  "uid": "commons:5765069",
+  "by": "TonyTheTiger (t/c/bio/en:WP:CHICAGO/en:WP:LOTM), CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:20090120_Obamas_Home_States_Ball_Dance_photo_op.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "2892868f8f8fcfcf"
+ },
+ "h-ginger": {
+  "src": "assets/photos/h-ginger.webp",
+  "uid": "commons:79931462",
+  "by": "Unknown authorUnknown author or not provided, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Gingerbread_House_Decorating_a_White_House_State_Floor_Room_for_Christmas_-_NARA_-_6926443.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3078383131311919"
+ },
+ "skydive-sdc": {
+  "src": "assets/photos/skydive-sdc.webp",
+  "uid": "commons:39872792",
+  "by": "Krzysztof Wilk, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Antonov_An-2_Skydive.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c0f3737b28818"
+ },
+ "balloon-tether": {
+  "src": "assets/photos/balloon-tether.webp",
+  "uid": "commons:16917716",
+  "by": "Al Stephenson, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:HOT_AIR_BALLOON_IS_PREPARED_FOR_AN_ASCENT_AT_THE_FIFTH_ANNUAL_OKTOBERFEST_AT_HELEN,_GEORGIA,_NEAR_ROBERTSTOWN...._-_NARA_-_557798.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "5858d8b056ce1856"
+ },
+ "euchre": {
+  "src": "assets/photos/euchre.webp",
+  "uid": "commons:155607400",
+  "by": "Fumikas Sagisavas, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:People_playing_ADNUNO_cards_around_a_table.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f4f233b9e989b933"
+ },
+ "depot": {
+  "src": "assets/photos/depot.webp",
+  "uid": "commons:77294707",
+  "by": "Marine 69-71, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Holbrook-Building-BNSF_Historic_Train_Depot-Marker.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "17140e97f3b18dd8"
+ },
+ "fabyan-garden": {
+  "src": "assets/photos/fabyan-garden.webp",
+  "uid": "commons:60622117",
+  "by": "PumpkinSky, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Miyazaki_Japanese_Moon_Bridge_8_-_Copy_LR.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8667626a6c3170b6"
+ },
+ "fabyan-walk": {
+  "src": "assets/photos/fabyan-walk.webp",
+  "uid": "commons:8296981",
+  "by": "Eli Pousson from Washington, DC, USA, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Dutch_Windmill,_National_Park_Seminary_02.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e0a0f0f49442c9c8"
+ },
+ "sled": {
+  "src": "assets/photos/sled.webp",
+  "uid": "commons:80260637",
+  "by": "PEO ACWA, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Children_Sledding_in_Kentucky_(46754088121).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "87221306c0213764"
+ },
+ "hardware": {
+  "src": "assets/photos/hardware.webp",
+  "uid": "commons:138211251",
+  "by": "Basile Morin, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d7f0ea2a2b494501"
+ },
+ "farmers": {
+  "src": "assets/photos/farmers.webp",
+  "uid": "commons:2488494",
+  "by": "Joe Mabel, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ballard_Farmers%27_Market_-_vegetables.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3bbbf8e397b5d5ed"
+ },
+ "coffee": {
+  "src": "assets/photos/coffee.webp",
+  "uid": "commons:74148727",
+  "by": "Billie Grace Ward from New York, USA, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Without_myself_stopping..._(15740529740).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "1676565c4c1a3a78"
+ },
+ "taco": {
+  "src": "assets/photos/taco.webp",
+  "uid": "commons:57466603",
+  "by": "https://www.flickr.com/photos/arvindgrover/, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Street_Tacos_Oaxaca.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f0cccccecce0f0f8"
+ },
+ "chinatown": {
+  "src": "assets/photos/chinatown.webp",
+  "uid": "commons:201913757",
+  "by": "Oleg Yunakov, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Chinatown_Gate_on_Wardour_Street.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b83a50b03414ccc4"
+ },
+ "architecture": {
+  "src": "assets/photos/architecture.webp",
+  "uid": "commons:21696090",
+  "by": "John Picken, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "1a124a1a480c0c1c"
+ },
+ "starved": {
+  "src": "assets/photos/starved.webp",
+  "uid": "commons:30034697",
+  "by": "Karen Blaha from Charlottesville, VA, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Whiteoak_Canyon_Waterfall_hike_(9520681524).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e0e0e2e2c0cce0e0"
+ },
+ "lakegeneva": {
+  "src": "assets/photos/lakegeneva.webp",
+  "uid": "commons:133869550",
+  "by": "Maksim Sokolov (maxergon.com), CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:A_lady_walking_in_Toronto%27s_lakeshore.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "73e0c1dce549b0e0"
+ },
+ "galena-night": {
+  "src": "assets/photos/galena-night.webp",
+  "uid": "commons:47399798",
+  "by": "Tony the Marine (talk), CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Main_Street_original_town-site_of_Florence_Arizona_National_Register_of_Historic_Places.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "707de5e2c8860201"
+ },
+ "range": {
+  "src": "assets/photos/range.webp",
+  "uid": "commons:70652450",
+  "by": "Sixflashphoto, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Scioto_Grove_-_Archery_Range_Target_1.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "64137239adf37f3f"
+ },
+ "topgolf": {
+  "src": "assets/photos/topgolf.webp",
+  "uid": "commons:26781753",
+  "by": "Bernard Gagnon, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Riverwalk_Golf_Club_Driving_range.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "fef2f0e04040081c"
+ },
+ "arcade": {
+  "src": "assets/photos/arcade.webp",
+  "uid": "commons:194794819",
+  "by": "PattayaPatrol, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:DFC_0847_A_person_stands_at_a_claw_machine_in_a_dimly_lit_arcade_surrounded_by_colorful_glowing_game_cabinets_and_neon_lights.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b48c039cace4d9d0"
+ },
+ "trampoline": {
+  "src": "assets/photos/trampoline.webp",
+  "uid": "commons:58823255",
+  "by": "Jakob Owens jakobowens1, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Jakob_Owens_2016_(Unsplash).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f0e0f2f2fefcf8e0"
+ },
+ "cooking": {
+  "src": "assets/photos/cooking.webp",
+  "uid": "commons:101770105",
+  "by": "Galo Naranjo, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:A_couple_of_young_Nukak_Mak%C3%BA_women_eat_local_fruits_while_cooking_a_meal.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "584a19197175d8c1"
+ },
+ "dance": {
+  "src": "assets/photos/dance.webp",
+  "uid": "commons:200699832",
+  "by": "Sdkb, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Swing_dance_in_Denver.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b0323030a3c3c0c0"
+ },
+ "spa": {
+  "src": "assets/photos/spa.webp",
+  "uid": "commons:134048723",
+  "by": "valokuvaaja Sonja Lahtinen, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mimmit_kyyryss%C3%A4.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "cb4b7c5c5cde8e87"
+ },
+ "gallery": {
+  "src": "assets/photos/gallery.webp",
+  "uid": "commons:36252609",
+  "by": "Moheen Reeyad, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Art_gallery_building,_Zilla_Shilpakala_Academy,_Chittagong_(01).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "2ccc4cd8d8d8cfcd"
+ },
+ "nighthike": {
+  "src": "assets/photos/nighthike.webp",
+  "uid": "commons:163062692",
+  "by": "USFWS Mountain Prairie, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Guided_Nature_Hike_Program_(5987671439).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "de9acafae9193cf8"
+ },
+ "pickleball": {
+  "src": "assets/photos/pickleball.webp",
+  "uid": "commons:65975778",
+  "by": "TheVillagesFL, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pickleball_Players.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "933136a2cacecec8"
+ },
+ "medieval": {
+  "src": "assets/photos/medieval.webp",
+  "uid": "commons:194777291",
+  "by": "Chris Woodrich, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Medieval_Times_Dinner_%26_Tournament,_Toronto,_Ontario,_2026-06-27_68.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "17159b93db594c4d"
+ },
+ "pizza": {
+  "src": "assets/photos/pizza.webp",
+  "uid": "commons:134055846",
+  "by": "Al Mahmud Khan, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Homemade_Pizza_in_Bangladesh.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f099a4c59155657a"
+ },
+ "puzzle": {
+  "src": "assets/photos/puzzle.webp",
+  "uid": "commons:31953973",
+  "by": "Jared Tarbell, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sky_puzzle.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "7943b1d998caccec"
+ },
+ "spanish": {
+  "src": "assets/photos/spanish.webp",
+  "uid": "commons:50044442",
+  "by": "Toben, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Spanish_Tapas.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "6d99d0cb1e66c666"
+ },
+ "n-ramen": {
+  "src": "assets/photos/n-ramen.webp",
+  "uid": "commons:8533102",
+  "by": "Diego Delso, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Restaurante-Ramen-Tokio-Japon00239.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "a3e3c3d9494bc3c2"
+ },
+ "n-hotpot": {
+  "src": "assets/photos/n-hotpot.webp",
+  "uid": "commons:204584942",
+  "by": "Bahnfrend, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Korean_BBQ_Saucy_Jack%27s_Fried_Chicken_Burger,_Hungry_Jack%27s_Bentley,_2026_(01).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "63870f7d7c35634e"
+ },
+ "n-donut": {
+  "src": "assets/photos/n-donut.webp",
+  "uid": "commons:26814342",
+  "by": "U.S. Department of State, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Secretary_John_Kerry_Delivers_Dunkin%27_Donuts_to_His_Brother,_Acting_Commerce_Secretary_Cameron_Kerry,_and_His_Staff.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "2e2d692d2726e697"
+ },
+ "n-gelato": {
+  "src": "assets/photos/n-gelato.webp",
+  "uid": "commons:199089742",
+  "by": "Hannah Clover, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Gelato_in_Hamilton.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3272dadadaba99d9"
+ },
+ "n-choc": {
+  "src": "assets/photos/n-choc.webp",
+  "uid": "commons:10252213",
+  "by": "Ginny, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Three_Godiva_truffles.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e3e3e62479796169"
+ },
+ "n-cheese": {
+  "src": "assets/photos/n-cheese.webp",
+  "uid": "commons:163600662",
+  "by": "CaliEditor76, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Cheese_Store_of_Beverly_Hills_Interior_%E2%80%93_Cheese_Counter_%E2%80%93_2023.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "cf4bc8583a1a1ada"
+ },
+ "n-botanic": {
+  "src": "assets/photos/n-botanic.webp",
+  "uid": "commons:104662737",
+  "by": "Michael Rowe, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Path_in_Kirstenbosch_Botanical_Gardens.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "7cb8f1f1f37135ae"
+ },
+ "n-butterfly": {
+  "src": "assets/photos/n-butterfly.webp",
+  "uid": "commons:79430926",
+  "by": "Mbrickn, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Butterfly_House_exterior.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "6e18191011991171"
+ },
+ "n-camp": {
+  "src": "assets/photos/n-camp.webp",
+  "uid": "commons:129678125",
+  "by": "Eden Aviv, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Camping_tent_on_tarp.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "cf060e1e9db9b38f"
+ },
+ "n-ski": {
+  "src": "assets/photos/n-ski.webp",
+  "uid": "commons:50116623",
+  "by": "FOTO:Fortepan \u2014 ID 52737: Adom\u00e1nyoz\u00f3/Donor: Unknown., Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Skiing,_snow,_skiing_Fortepan_52737.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d2863e3117b1f111"
+ },
+ "n-rage": {
+  "src": "assets/photos/n-rage.webp",
+  "uid": "commons:187624542",
+  "by": "Wikimedia Commons, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Dayton%27s_New_Ferry_Ready_for_Launching_-_DPLA_-_636b7a20bf21f8785fca32c6d9abef22.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f3071f8f3e3b0e10"
+ },
+ "n-exotic": {
+  "src": "assets/photos/n-exotic.webp",
+  "uid": "commons:71265253",
+  "by": "Matthew Burke, CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:October_14_2017_Com_Sports_Car_Club_(232057929).jpeg",
+  "from": "Wikimedia Commons",
+  "hash": "11c4711363090448"
+ },
+ "n-boat": {
+  "src": "assets/photos/n-boat.webp",
+  "uid": "commons:76628900",
+  "by": "Michael Rivera, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Laura_S._Walker_State_Park_paddle_pontoon_boat_in_Lake_Laura.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "33423084c08cc2c7"
+ },
+ "n-fish": {
+  "src": "assets/photos/n-fish.webp",
+  "uid": "commons:97389050",
+  "by": "Jim Evans, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Galveston%27s_61_Street_Fishing_Pier.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f0fcfefc8fcfecfe"
+ },
+ "n-curl": {
+  "src": "assets/photos/n-curl.webp",
+  "uid": "commons:83471576",
+  "by": "Michael (a.k.a. moik) McCullough, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Curling_Stones.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "18012704989ca1c1"
+ },
+ "n-boulder": {
+  "src": "assets/photos/n-boulder.webp",
+  "uid": "commons:155021133",
+  "by": "Bondarev.gal, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Severnaya_Stena_Bouldering_Gym_SpB.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "391e8eca0a3b71dc"
+ },
+ "n-float": {
+  "src": "assets/photos/n-float.webp",
+  "uid": "commons:17935347",
+  "by": "rl2011, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Float_tank_in_Israel-_Galim_center.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "8081c040b0e0f8f8"
+ },
+ "n-candlemake": {
+  "src": "assets/photos/n-candlemake.webp",
+  "uid": "commons:122159760",
+  "by": "Jeff Buck, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cheshire_Workshops_Candle_Factory,_Higher_Burwardsley_-_geograph.org.uk_-_3715236.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "cc818045c1d7fffe"
+ },
+ "n-perfume": {
+  "src": "assets/photos/n-perfume.webp",
+  "uid": "commons:115567983",
+  "by": "ArchaiOptix, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Corinthian_plastic_aryballos_-_crouching_ram_-_Athens_NAM.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b2372b068c86c6c8"
+ },
+ "n-ring": {
+  "src": "assets/photos/n-ring.webp",
+  "uid": "commons:147476824",
+  "by": "Mauro Cateb, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Making_a_ring.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "6c6034e07031e687"
+ },
+ "n-forge": {
+  "src": "assets/photos/n-forge.webp",
+  "uid": "commons:192001771",
+  "by": "Tool Dude8mm, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Anvil_Ironworks_Blacksmith_Forge_Edited_2020_(49917508321).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c6cdb1b1d8a0a1a1"
+ },
+ "n-record": {
+  "src": "assets/photos/n-record.webp",
+  "uid": "commons:61692286",
+  "by": "Mr Cup / Fabien Barral iammrcup, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Vinyl_collection_at_a_record_store_(Unsplash).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3cacfbd6d6f0f078"
+ },
+ "n-antique": {
+  "src": "assets/photos/n-antique.webp",
+  "uid": "commons:10547407",
+  "by": "Infrogmation of New Orleans, CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mandeville_Antique_shop_porch.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "b3b3abeb8b8fcde7"
+ },
+ "n-haunt": {
+  "src": "assets/photos/n-haunt.webp",
+  "uid": "commons:24628331",
+  "by": "Joe Mabel, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Deep_Ellum_-_SlaughterHouse_Haunted_House_01.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "313d0a0b230f8fff"
+ },
+ "n-shelter": {
+  "src": "assets/photos/n-shelter.webp",
+  "uid": "commons:197875138",
+  "by": "U.S. Army photo by Sgt. Max Elliott, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Military_police_and_Civil_Affairs_Soldiers_volunteer_at_Vilnius_animal_shelter_(9876969).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b0b0f054d111319c"
+ },
+ "n-concert": {
+  "src": "assets/photos/n-concert.webp",
+  "uid": "commons:194696577",
+  "by": "Mind Booster Noori, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Biolence_live_in_TreBARunA,_Lamego.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "cb367189c3e05018"
+ },
+ "n-class5": {
+  "src": "assets/photos/n-class5.webp",
+  "uid": "commons:160152451",
+  "by": "U.S. Army 2CR by Spc. Hubert Delany, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Polish_language_class_immerses_Soldiers_in_cultural_landscape_(4507800).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e9ed6d390103060"
+ },
+ "c-shedd": {
+  "src": "assets/photos/c-shedd.webp",
+  "uid": "commons:21815718",
+  "by": "Setiawan Soekamtoputra, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Shedd_Aquarium_Front_1.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "f6d6d4148ef0f0f7"
+ },
+ "c-garfield": {
+  "src": "assets/photos/c-garfield.webp",
+  "uid": "commons:4442672",
+  "by": "Richie D., CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Garfield_Park_Conservatory_Structure.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f06670b4eeb0fcf8"
+ },
+ "c-botanic": {
+  "src": "assets/photos/c-botanic.webp",
+  "uid": "commons:994533",
+  "by": "No machine-readable author provided. Kaosfere assumed (based, CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Chicago_Botanic_Garden_-_Zig_Zag_Bridge.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d1c1c8c4cc305a52"
+ },
+ "c-mam": {
+  "src": "assets/photos/c-mam.webp",
+  "uid": "commons:1727920",
+  "by": "Michael Hicks (Mulad), CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Milwaukee_Art_Museum_1_(Mulad).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c6cfe9e8e8f0f8f8"
+ },
+ "_pools": {
+  "Park": [],
+  "Nature preserve": [
+   {
+    "src": "assets/photos/pool-nature-preserve-1.webp",
+    "uid": "commons:75268048",
+    "by": "Thomson200, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Cascade_Springs_Nature_Preserve_boardwalk,_Atlanta,_Dec_2018_1.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "e3713935b1b078b8"
+   },
+   {
+    "src": "assets/photos/pool-nature-preserve-2.webp",
+    "uid": "commons:75268047",
+    "by": "Thomson200, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Cascade_Springs_Nature_Preserve_boardwalk,_Atlanta,_Dec_2018_2.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "e0b0f8cd886c6f2d"
+   },
+   {
+    "src": "assets/photos/pool-nature-preserve-3.webp",
+    "uid": "commons:76320803",
+    "by": "Fredlyfish4, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Lee_Tartt_Nature_Preserve_6.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "eced73edccdcd4e4"
+   },
+   {
+    "src": "assets/photos/pool-nature-preserve-4.webp",
+    "uid": "commons:79205493",
+    "by": "Gpwitteveen, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Upper_Herring_Lake_2019_May_18_nature_preserve.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "686818b0d0dcf0f0"
+   },
+   {
+    "src": "assets/photos/pool-nature-preserve-5.webp",
+    "uid": "commons:54902603",
+    "by": "David Adam Kess, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:(Boardwalk)_Green_Cay_Wetlands_and_Nature_Center,_Photography_by_David_Adam_Kess_pic.aabb42.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "4d7d0550124201d9"
+   },
+   {
+    "src": "assets/photos/pool-nature-preserve-6.webp",
+    "uid": "commons:155254746",
+    "by": "NPS Photo, Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Boardwalk_at_Dyke_Marsh_Wildlife_Preserve_(e5fabc76-f2db-477c-b1ec-730ce02d4994).JPG",
+    "from": "Wikimedia Commons",
+    "hash": "e0a6c6cb7958d8fc"
+   }
+  ],
+  "Garden": [
+   {
+    "src": "assets/photos/pool-garden-1.webp",
+    "uid": "commons:39540301",
+    "by": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Singapore_Flower-Dome-and-Cloud-Forest-in-The-Gardens-01.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "6664d9a9e1f1f0e0"
+   },
+   {
+    "src": "assets/photos/pool-garden-2.webp",
+    "uid": "commons:2781229",
+    "by": "Photo by and (c)2007 Derek Ramsey (Ram-Man).  Co-attribution, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Lily_Lilium_%27Citronella%27_Flower.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "24c4111234243030"
+   },
+   {
+    "src": "assets/photos/pool-garden-3.webp",
+    "uid": "commons:3551961",
+    "by": "Photo by and (c)2008 Derek Ramsey (Ram-Man).  Co-attribution, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Allium_%27Lucy_Ball%27_Pink_Flower_Head_2236px.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "8d8682a3a7c6b232"
+   },
+   {
+    "src": "assets/photos/pool-garden-4.webp",
+    "uid": "commons:3534449",
+    "by": "Photo by and (c)2008 Derek Ramsey (Ram-Man).  Co-attribution, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "e471e8ccecf07177"
+   },
+   {
+    "src": "assets/photos/pool-garden-5.webp",
+    "uid": "commons:4670929",
+    "by": "Photo by and (c)2008 Derek Ramsey (Ram-Man), GFDL 1.2",
+    "link": "https://commons.wikimedia.org/wiki/File:Osteospermum_Flower_Power_Spider_Purple_2134px.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "ac787091d4c8f8d8"
+   },
+   {
+    "src": "assets/photos/pool-garden-6.webp",
+    "uid": "commons:153433972",
+    "by": "89Traveler, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Flower_garden_Hopewell_Furnace.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "b69063eae7679dd8"
+   }
+  ],
+  "Library": [
+   {
+    "src": "assets/photos/pool-library-1.webp",
+    "uid": "commons:2151500",
+    "by": "Diliff, CC BY 2.5",
+    "link": "https://commons.wikimedia.org/wiki/File:NYC_Public_Library_Research_Room_Jan_2006-1-_3.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "93798cb3e88e8e96"
+   },
+   {
+    "src": "assets/photos/pool-library-2.webp",
+    "uid": "commons:95951722",
+    "by": "Chongkian, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Johor_Public_Library_Corporation_(2020).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "61f35a1ca68a0861"
+   },
+   {
+    "src": "assets/photos/pool-library-3.webp",
+    "uid": "commons:85187513",
+    "by": "Sgerbic, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Christchurch_Public_Library_interior_001.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "5898303c35b0185c"
+   },
+   {
+    "src": "assets/photos/pool-library-4.webp",
+    "uid": "commons:157571020",
+    "by": "John Phelan, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Princeton_Public_Library_interior,_Princeton_MA.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "33282626e4d6948e"
+   },
+   {
+    "src": "assets/photos/pool-library-5.webp",
+    "uid": "commons:164313367",
+    "by": "Simon Tsu, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sherwood_Public_Library_Interior_2022.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "66a0c323cc83335b"
+   },
+   {
+    "src": "assets/photos/pool-library-6.webp",
+    "uid": "commons:164316703",
+    "by": "Simon Tsu, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tualatin_Public_Library_Interior_2022.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "7269cfae3a78777"
+   }
+  ],
+  "Public art": [],
+  "Historic site": [
+   {
+    "src": "assets/photos/pool-historic-site-1.webp",
+    "uid": "commons:149572660",
+    "by": "W\u00fcnderbrot, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Old_scripps_2024.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f67ece16f29d1e0"
+   },
+   {
+    "src": "assets/photos/pool-historic-site-2.webp",
+    "uid": "commons:189663331",
+    "by": "E bailey, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:National_Historic_Landmark_plaque_for_US_Immigration_Station_Angel_Island.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "16060b934b090989"
+   },
+   {
+    "src": "assets/photos/pool-historic-site-3.webp",
+    "uid": "commons:203515407",
+    "by": "Onetrillionpixels, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Historic_Chicago_Landmark,_Marshall_Fields_Clock.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2b6b673567276e36"
+   },
+   {
+    "src": "assets/photos/pool-historic-site-4.webp",
+    "uid": "commons:147065989",
+    "by": "Msact, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Roseland_Cottage_National_Historic_Landmark_Marker.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2d2c8616363637c0"
+   },
+   {
+    "src": "assets/photos/pool-historic-site-5.webp",
+    "uid": "commons:200931878",
+    "by": "IcedCowboyCoffee, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Historic_Purse_Building_in_Dallas_TX.png",
+    "from": "Wikimedia Commons",
+    "hash": "a3a1ef67ee8ecb59"
+   },
+   {
+    "src": "assets/photos/pool-historic-site-6.webp",
+    "uid": "commons:32022707",
+    "by": "Tony the Marine (talk) / Marine 69-71 at en.wikipedia, Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Phoenix-Pueblo_Grande_Ruin-National_Historic_Landmark_Marker.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "6f5f1f53573f3f3b"
+   }
+  ],
+  "Beach": [],
+  "Waterfall": [],
+  "Scenic view": [],
+  "Market": [
+   {
+    "src": "assets/photos/pool-market-1.webp",
+    "uid": "commons:79215467",
+    "by": "Michael Barera, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Grand_Prairie_May_2019_29_(Grand_Prairie_Farmers_Market).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "9b9c96969696b261"
+   },
+   {
+    "src": "assets/photos/pool-market-2.webp",
+    "uid": "commons:120278674",
+    "by": "Mattsjc, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympia_Farmers_Market_01.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c5cf4e5e0a462321"
+   },
+   {
+    "src": "assets/photos/pool-market-3.webp",
+    "uid": "commons:11321506",
+    "by": "Stig Aron Kamonen, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Farmers_Market_Stig_Aron_Kamonen.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "ccb4b4d8d8d8"
+   },
+   {
+    "src": "assets/photos/pool-market-4.webp",
+    "uid": "commons:135676237",
+    "by": "Syced, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:UNU_Farmers%27_Market_3.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "1850498cc5e3880"
+   },
+   {
+    "src": "assets/photos/pool-market-5.webp",
+    "uid": "commons:135676246",
+    "by": "Syced, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:UNU_Farmers%27_Market_5.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "b348dce4f0612090"
+   },
+   {
+    "src": "assets/photos/pool-market-6.webp",
+    "uid": "commons:135676233",
+    "by": "Syced, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:UNU_Farmers%27_Market_2.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "397b37b499323434"
+   }
+  ],
+  "Disc golf": [
+   {
+    "src": "assets/photos/pool-disc-golf-1.webp",
+    "uid": "commons:84777418",
+    "by": "Schwede66, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Disc_golf_basket_025.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c86ccc88cd404444"
+   },
+   {
+    "src": "assets/photos/pool-disc-golf-2.webp",
+    "uid": "commons:117527043",
+    "by": "Sirspinzalot, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Disc_Golf_Basket_at_Puteri_Harbor_DGC.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "4863f0f9f9fbf373"
+   },
+   {
+    "src": "assets/photos/pool-disc-golf-3.webp",
+    "uid": "commons:133727074",
+    "by": "Evan Lovely from Portland, OR, USA, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Disc_Golf_Basket_with_Light_(4624951338).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f0b020b0f333c344"
+   },
+   {
+    "src": "assets/photos/pool-disc-golf-4.webp",
+    "uid": "commons:155056557",
+    "by": "N. Giles, USACE, Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Disc_golf_basket_9,_Buffumville_Lake_Park.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "e8d11692a88cc5d6"
+   },
+   {
+    "src": "assets/photos/pool-disc-golf-5.webp",
+    "uid": "commons:97222627",
+    "by": "scott_debney, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Ohio_Blizzard_of_2008_-_Disc_golf_basket_in_a_snow-filled_backyard.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f06060e0fcd8d0e0"
+   },
+   {
+    "src": "assets/photos/pool-disc-golf-6.webp",
+    "uid": "commons:97222485",
+    "by": "City of Boulder, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Practice_Basket_at_Valmont_Park_Disc_Golf_Course_in_Boulder,_CO.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c3e37839e9753094"
+   }
+  ],
+  "Attraction": [],
+  "Museum": [],
+  "Gallery": [
+   {
+    "src": "assets/photos/pool-gallery-1.webp",
+    "uid": "commons:89274662",
+    "by": "Michal Klajban, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%22Everything_is_Going_to_be_Alright%22_artwork,_Christchurch_Art_Gallery,_Christchurch,_New_Zealand.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "5b4e4d5b6f6f1f3f"
+   },
+   {
+    "src": "assets/photos/pool-gallery-2.webp",
+    "uid": "commons:64924157",
+    "by": "Krzysztof Golik, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Central_Art_Gallery_in_Christchurch_11.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "b3b1d1434363335f"
+   },
+   {
+    "src": "assets/photos/pool-gallery-3.webp",
+    "uid": "commons:62338004",
+    "by": "Stinglehammer, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Kelvingrove_Art_Gallery_and_Museum_-_exterior.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "9998282931100404"
+   },
+   {
+    "src": "assets/photos/pool-gallery-4.webp",
+    "uid": "commons:142118387",
+    "by": "Vyacheslav Argenberg, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Yerevan,_Art_store,_Art_gallery,_Photography_store,_Photography_exhibition,_Armenia.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "d8d9c9cbf9f4fce8"
+   },
+   {
+    "src": "assets/photos/pool-gallery-5.webp",
+    "uid": "commons:14472033",
+    "by": "David Dixon, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Manchester_Art_Gallery_-_geograph.org.uk_-_1748756.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "8ecfcf8b4b83cb9a"
+   },
+   {
+    "src": "assets/photos/pool-gallery-6.webp",
+    "uid": "commons:165304199",
+    "by": "Syced, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Art_Gallery_Minamiazabu.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "86e6cacb4e07b391"
+   }
+  ],
+  "Zoo": [],
+  "Aquarium": [],
+  "Theatre": [],
+  "Cinema": [],
+  "Planetarium": [],
+  "Bowling": [],
+  "Mini golf": [],
+  "Escape room": [],
+  "Arcade": [
+   {
+    "src": "assets/photos/pool-arcade-1.webp",
+    "uid": "commons:93149873",
+    "by": "Arcade Perfect, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_1.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "8080818189a90640"
+   },
+   {
+    "src": "assets/photos/pool-arcade-2.webp",
+    "uid": "commons:195587391",
+    "by": "Staffan Vilcans, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Arcade_machines_-_13332978733.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "1e1b1b08048dd4c0"
+   },
+   {
+    "src": "assets/photos/pool-arcade-3.webp",
+    "uid": "commons:93149874",
+    "by": "Arcade Perfect, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_and_Pinball_Machines.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2362536321279ba9"
+   },
+   {
+    "src": "assets/photos/pool-arcade-4.webp",
+    "uid": "commons:93149875",
+    "by": "Arcade Perfect, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Retrovolt_Arcade_2017_-_Arcade_Machines_2.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "e0f0b292b424d407"
+   },
+   {
+    "src": "assets/photos/pool-arcade-5.webp",
+    "uid": "commons:195587387",
+    "by": "Staffan Vilcans, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Arcade_machines.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "1e1b190c0c8cd4c1"
+   },
+   {
+    "src": "assets/photos/pool-arcade-6.webp",
+    "uid": "commons:194281683",
+    "by": "Roedor Pacheco, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:M%C3%A1quinas_arcade_en_la_Gran_Plaza_Mazatl%C3%A1n,_20_de_junio_de_2026_04.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "32beb2f2f870f0e4"
+   }
+  ],
+  "Ice skating": [],
+  "Winery": [],
+  "Brewery": [],
+  "Distillery": [],
+  "Ice cream": [],
+  "Amusement park": [],
+  "Bookshop": [],
+  "Record shop": [],
+  "Antiques": [
+   {
+    "src": "assets/photos/pool-antiques-1.webp",
+    "uid": "commons:181122393",
+    "by": "Marsilar, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:02026_1047_Antique_shop.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "969694ae9e969eb9"
+   },
+   {
+    "src": "assets/photos/pool-antiques-2.webp",
+    "uid": "commons:181122394",
+    "by": "Marsilar, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:02026_1045_Antique_shop.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "7828fc2c6e464480"
+   },
+   {
+    "src": "assets/photos/pool-antiques-3.webp",
+    "uid": "commons:172190852",
+    "by": "Tess Mattew, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:2024.06.27_Antique_Shop_in_Baranovichi.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "aeaeaeccd4c0e0e0"
+   },
+   {
+    "src": "assets/photos/pool-antiques-4.webp",
+    "uid": "commons:132121379",
+    "by": "Tyler A. McNeil, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Antique_shop,_Esperance,_New_York.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "664644fcecc8c98"
+   },
+   {
+    "src": "assets/photos/pool-antiques-5.webp",
+    "uid": "commons:173424693",
+    "by": "Tess Mattew, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:2025.08.20_Shabby_Antique_Shop_in_Minsk_02.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "b8b9da93b250b020"
+   },
+   {
+    "src": "assets/photos/pool-antiques-6.webp",
+    "uid": "commons:173424716",
+    "by": "Tess Mattew, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:2025.08.20_Shabby_Antique_Shop_in_Minsk_03.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "cc1eb8dce4fcf4d4"
+   }
+  ],
+  "Thrift": [
+   {
+    "src": "assets/photos/pool-thrift-1.webp",
+    "uid": "commons:140532687",
+    "by": "Someone Not Awful, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Knick_knacks_in_Dutch_thrift_store.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "64a4e166a2c68e99"
+   },
+   {
+    "src": "assets/photos/pool-thrift-2.webp",
+    "uid": "commons:192305441",
+    "by": "Chicken4War, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Recollections_thrift_store,_Penetanguishene_2026.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "e0735b7a7e67bee0"
+   },
+   {
+    "src": "assets/photos/pool-thrift-3.webp",
+    "uid": "commons:203997401",
+    "by": "Alexis Jazz, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Just_In_Time_Too_thrift_store_1.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "5c193373f3c5c698"
+   },
+   {
+    "src": "assets/photos/pool-thrift-4.webp",
+    "uid": "commons:203997403",
+    "by": "Alexis Jazz, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Just_In_Time_Too_thrift_store_3.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "a6a66722c0d9e2f9"
+   },
+   {
+    "src": "assets/photos/pool-thrift-5.webp",
+    "uid": "commons:203997442",
+    "by": "Alexis Jazz, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Make_an_Offer_Shoppe_thrift_store_kitchen.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "e464a5c4ceb0c464"
+   },
+   {
+    "src": "assets/photos/pool-thrift-6.webp",
+    "uid": "commons:203997413",
+    "by": "Alexis Jazz, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Just_In_Time_Too_thrift_store_6.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "3435351d0d0f004d"
+   }
+  ],
+  "ev-music": [],
+  "ev-comedy": [],
+  "ev-yoga": [],
+  "ev-sound": [],
+  "ev-market": [],
+  "ev-game": [
+   {
+    "src": "assets/photos/pool-ev-game-1.webp",
+    "uid": "commons:76694092",
+    "by": "Monaam Ben Fredj, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tawleh_Players_01.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f8c0e8ece8ea99b9"
+   },
+   {
+    "src": "assets/photos/pool-ev-game-2.webp",
+    "uid": "commons:76694090",
+    "by": "Monaam Ben Fredj, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tawleh_Players_03.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "cae86c7e68605060"
+   },
+   {
+    "src": "assets/photos/pool-ev-game-3.webp",
+    "uid": "commons:76694091",
+    "by": "Monaam Ben Fredj, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tawleh_Players_02.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f8c0c0681cd4cece"
+   }
+  ],
+  "ev-art": [],
+  "ev-food": [],
+  "ev-other": []
+ }
+}
