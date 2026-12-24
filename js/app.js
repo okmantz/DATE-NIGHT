@@ -4,10 +4,10 @@
   var view = document.getElementById('view'), sheet = document.getElementById('sheet');
   if (!S.loc) S.loc = S.home;
   if (!S.seenDaily) S.seenDaily = {};
-  var forecast = [], events = [], eventsUpdated = '', ticketed = [], nearby = [], marks = [], liveItems = [], liveLabel = '', aiSources = [], match = null, eventErrors = [], photos = {}, nearState = 'loading';
+  var forecast = [], events = [], eventsUpdated = '', ticketed = [], nearby = [], marks = [], liveItems = [], liveLabel = '', aiSources = [], match = null, eventErrors = [], nearState = 'loading';
   var today = iso(new Date());
-  var f = { budget: S.budget, vibe: '', q: '', date: today, energy: 0, setting: 'auto', season: false, shown: 18, radius: S.radius, sort: 'best' };
-  var evFilter = { when: 'all', free: false }, nearKind = '', top5 = [], top5Seen = {}, plan = null;
+  var f = { budget: S.budget, type: '', vibe: '', q: '', date: today, energy: 0, setting: 'auto', season: false, shown: 18, radius: S.radius, sort: 'best' };
+  var evFilter = { when: 'all', free: false }, nearKind = '', nearFree = false, top5 = [], top5Seen = {}, plan = null;
   /* Listings with a known last day, so finished shows never get recommended. */
   var UNTIL = { 'winter-wonder': '2027-01-01', rocknlights: '2027-01-02', 'aurora-lights': '2026-12-27', illumination: '2027-01-02', christkindl: '2026-12-24' };
 
@@ -39,43 +39,35 @@
       '<rect width="320" height="200" fill="url(#' + g + ')"/><circle cx="' + (40 + n % 240) + '" cy="' + (20 + (n >> 8) % 60) + '" r="' + (60 + n % 50) + '" fill="hsl(' + h[1] + ',70%,70%)" fill-opacity=".14"/><circle cx="' + (30 + (n >> 5) % 260) + '" cy="' + (140 + (n >> 11) % 60) + '" r="' + (50 + (n >> 3) % 60) + '" fill="#fff" fill-opacity=".05"/>' +
       '<g transform="translate(118 56) scale(3.5)" fill="none" stroke="hsl(' + h[1] + ',70%,86%)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[v] || ICONS.romantic) + '</g></svg>';
   }
-  function source(i) {
-    var p = photos[i.id] || (i.like && photos[i.like]);
-    if (p && p.src) return { src: p.src };
-    if (i.image && safeUrl(i.image)) return { src: i.image };
-    var wiki = i.wiki || (i.like && (lookup(i.like) || {}).wiki);
-    return wiki ? { wiki: wiki } : null;
-  }
   function media(i, tag, extra) {
-    var s = source(i), attr = !s ? '' : s.src ? ' data-src="' + esc(s.src) + '"' : ' data-wiki="' + esc(s.wiki) + '"';
-    if (s && s.src && i.wiki) attr += ' data-next="' + esc(i.wiki) + '"';
-    return '<div class="art ' + (extra || '') + '">' + art(i) + (attr ? '<img alt="" decoding="async" referrerpolicy="no-referrer"' + attr + '>' : '') + (tag ? '<span class="tag">' + esc(tag) + '</span>' : '') + '</div>';
-  }
-  function wikiImage(img, title) {
-    var c = S.imgCache[title];
-    function use(u) { img.dataset.alt = u; img.src = u.replace(/\/\d+px-/, '/960px-'); }
-    if (c !== undefined) { if (c) use(c); else img.remove(); return; }
-    fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.replace(/ /g, '_'))).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) {
-      var u = (j.thumbnail && j.thumbnail.source) || ''; S.imgCache[title] = u; Store.save(); if (u) use(u); else img.remove();
-    }).catch(function () {});
+    return '<div class="art ' + (extra || '') + '">' + art(i) + '<img alt="" decoding="async" referrerpolicy="no-referrer" data-pid="' + esc(i.id) + '">' + (tag ? '<span class="tag">' + esc(tag) + '</span>' : '') + '</div>';
   }
   function fill(img) {
-    img.onload = function () { img.classList.add('on'); };
-    img.onerror = function () {
-      if (img.dataset.alt && img.getAttribute('src') !== img.dataset.alt) img.src = img.dataset.alt;
-      else if (img.dataset.next) { var t = img.dataset.next; delete img.dataset.next; wikiImage(img, t); }
-      else img.remove();
-    };
-    if (img.dataset.src) img.src = img.dataset.src; else wikiImage(img, img.dataset.wiki);
+    var i = lookup(img.dataset.pid); if (!i) return;
+    var tries = 0;
+    (function load() {
+      window.Photos.resolve(i).then(function (p) {
+        if (!p) return img.remove();
+        img.onload = function () {
+          img.classList.add('on');
+          var box = img.parentNode;
+          if (p.example && box && !box.classList.contains('thumb') && !box.querySelector('.eg')) box.insertAdjacentHTML('beforeend', '<span class="eg">Example photo</span>');
+          var credit = sheet.querySelector('[data-credit="' + i.id + '"]');
+          if (credit && p.by) credit.textContent = ' Photo: ' + p.by + (p.from ? ', via ' + p.from : '') + (p.example ? '. An example, not this venue.' : '.');
+        };
+        img.onerror = function () { window.Photos.broken(i.id, p.src); if (tries++ < 2) load(); else img.remove(); };
+        img.src = p.src;
+      });
+    })();
   }
   var seer = window.IntersectionObserver ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { seer.unobserve(e.target); fill(e.target); } }); }, { rootMargin: '300px' }) : null;
-  function loadImages(root) { $$('img[data-src],img[data-wiki]', root).forEach(function (img) { if (seer) seer.observe(img); else fill(img); }); }
+  function loadImages(root) { $$('img[data-pid]', root).forEach(function (img) { if (seer) seer.observe(img); else fill(img); }); }
 
   var registry = {};
   function reg(i) { registry[i.id] = i; return i; }
   function lookup(id) { return registry[id] || window.CATALOG.filter(function (i) { return i.id === id; })[0] || (S.saved[id]) || (S.history.filter(function (h) { return h.item.id === id; })[0] || {}).item; }
   function heart(i) { return '<span class="heart' + (S.saved[i.id] ? ' on' : '') + '" role="button" tabindex="0" data-heart="' + esc(i.id) + '" aria-label="Save"><svg viewBox="0 0 24 24">' + ICONS.romantic + '</svg></span>'; }
-  function badge(i) { return i.date ? niceDate(i.date) + (i.time ? ', ' + niceTime(i.time) : '') : (i.rating ? i.rating.toFixed(1) + ' on Google' : ''); }
+  function badge(i) { return i.theme ? 'Theme night' : i.date ? niceDate(i.date) + (i.time ? ', ' + niceTime(i.time) : '') : (i.rating ? i.rating.toFixed(1) + ' on Google' : ''); }
   function card(i) {
     reg(i);
     return '<div class="card" data-open="' + esc(i.id) + '" role="button" tabindex="0">' + media(i, badge(i)) + heart(i) + '<div class="body"><h3>' + esc(i.title) + '</h3><div class="meta">' + esc(where(i)) + '</div><div class="price' + (i.high === 0 ? ' free' : '') + '">' + priceText(i) + '</div></div></div>';
@@ -97,7 +89,7 @@
     var words = q.toLowerCase().split(/[^a-z0-9]+/).filter(function (w) { return w.length > 2 && !/^(date|night|something|the|and|for|with|want)$/.test(w); });
     if (!words.length) return 0;
     words = words.map(function (w) { return w.length > 6 ? w.replace(/ing$/, '') : w; });
-    var title = (i.title + ' ' + (i.wiki || '')).toLowerCase(), body = (i.venue + ' ' + i.desc + ' ' + i.town).toLowerCase();
+    var title = (i.title + ' ' + (i.wiki || '')).toLowerCase(), body = (i.venue + ' ' + i.desc + ' ' + i.town + (i.theme ? ' theme themed dress up costume' : '') + (i.unique ? ' unique different unusual' : '') + (i.high === 0 ? ' free' : '') + (i.atHome ? ' at home' : '')).toLowerCase();
     var vibe = (i.vibes || []).map(function (v) { return v + ' ' + (SYN[v] || ''); }).join(' ');
     var total = words.reduce(function (s, w) { return s + (title.indexOf(w) > -1 ? 30 : body.indexOf(w) > -1 ? 15 : vibe.indexOf(w) > -1 ? 6 : 0); }, 0);
     return total || -1;
@@ -106,6 +98,7 @@
   function allowed(i, o) {
     var month = +o.date.slice(5, 7);
     if (i.low != null && i.low > o.budget) return false;
+    if (o.budget === 0 && i.high !== 0) return false;
     if (miles(i) > o.radius) return false;
     if (!o.season && i.months && i.months.indexOf(month) < 0) return false;
     if (UNTIL[i.id] && o.date > UNTIL[i.id]) return false;
@@ -117,9 +110,10 @@
       if (!allowed(i, f)) return null;
       if (f.vibe && (i.vibes || []).indexOf(f.vibe) < 0) return null;
       if (f.energy && i.energy !== f.energy) return null;
+      if ((f.type === 'theme' && !i.theme) || (f.type === 'unique' && !i.unique) || (f.type === 'free' && i.high !== 0)) return null;
       if ((f.setting === 'in' && i.setting === 'out') || (f.setting === 'out' && i.setting === 'in')) return null;
       var ts = textScore(i, q); if (ts < 0) return null;
-      var s = fit(i, taste) + ts + (i.date ? 3 : 0) + (i.verified ? 1.5 : 0) - miles(i) / (ts ? 100 : 25) + (i.low == null ? -1 : 0) + (f.vibe && i.vibes[0] === f.vibe ? 3 : 0);
+      var s = fit(i, taste) + ts + (i.date ? 3 : 0) + (i.verified ? 1.5 : 0) + (i.unique ? 1.5 : 0) - miles(i) / (ts ? 100 : 25) + (i.low == null ? -1 : 0) + (f.vibe && i.vibes[0] === f.vibe ? 3 : 0);
       if (f.setting === 'auto' && w && w.bad && i.setting === 'out') s -= 8;
       return { i: i, s: s + (hash(i.id + f.date) % 1000) / 250 };
     }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).map(function (x) { return x.i; });
@@ -131,7 +125,10 @@
   function shuffle5() {
     var best = results().slice(0, 40), fresh = best.filter(function (i) { return !top5Seen[i.id]; });
     if (fresh.length < 5) { top5Seen = {}; fresh = best; }
-    top5 = fresh.map(function (i) { return [Math.random(), i]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 5).map(function (x) { top5Seen[x[1].id] = 1; return x[1]; });
+    var mixed = fresh.map(function (i) { return [Math.random(), i]; }).sort(function (a, b) { return a[0] - b[0]; }).map(function (x) { return x[1]; });
+    var odd = mixed.filter(function (i) { return i.unique; }).slice(0, 2);
+    top5 = odd.concat(mixed.filter(function (i) { return odd.indexOf(i) < 0; })).slice(0, 5);
+    top5.forEach(function (i) { top5Seen[i.id] = 1; });
   }
   /* The same pick all day for a given town; a new one tomorrow. */
   function daily() {
@@ -141,6 +138,8 @@
     var recent = Object.keys(S.seenDaily).map(function (k) { return S.seenDaily[k]; }).slice(-30);
     var list = window.CATALOG.filter(function (i) { return allowed(i, { date: today, budget: S.budget, radius: S.radius, season: false }) && !(w && w.bad && i.setting === 'out') && recent.indexOf(i.id) < 0; });
     if (!list.length) list = window.CATALOG;
+    var odd = list.filter(function (i) { return i.unique; });
+    if (odd.length && hash(key) % 3) list = odd;
     var pick = list.slice().sort(function (a, b) { return hash(a.id + key) - hash(b.id + key); })[0];
     if (w) { S.seenDaily[key] = pick.id; var keys = Object.keys(S.seenDaily); if (keys.length > 45) delete S.seenDaily[keys[0]]; Store.save(); }
     return pick;
@@ -172,7 +171,7 @@
     return base.sort(function (a, b) { return a - b; }).map(function (b) { return [b, b === 0 ? 'Free only' : b >= 1000 ? 'Any budget' : 'Up to $' + b]; });
   }
   function filters(full) {
-    var h = select('s-v', 'Mood', [['', 'Any mood']].concat(VIBES.map(function (v) { return [v, cap(v)]; })), f.vibe) +
+    var h = (full ? select('s-t', 'Type', [['', 'All ideas'], ['free', 'Free'], ['theme', 'Theme nights'], ['unique', 'Something different']], f.type) : '') + select('s-v', 'Mood', [['', 'Any mood']].concat(VIBES.map(function (v) { return [v, cap(v)]; })), f.vibe) +
       select('s-b', 'Budget', budgetOpts(), f.budget) + select('s-d', 'When', dateOpts(), f.date);
     if (full) h += select('s-s', 'Setting', [['auto', 'Weather smart'], ['both', 'In or out'], ['in', 'Indoors'], ['out', 'Outdoors']], f.setting) +
       select('s-e', 'Energy', [[0, 'Any energy'], [1, 'Low key'], [2, 'Some movement'], [3, 'Bring it on']], f.energy) +
@@ -182,9 +181,16 @@
     return '<div class="rail filters">' + h + '</div>';
   }
   function bind(after) {
-    var map = { 's-v': function (v) { f.vibe = v; }, 's-b': function (v) { f.budget = +v; S.budget = f.budget; }, 's-d': function (v) { f.date = v; weatherLine(); }, 's-s': function (v) { f.setting = v; },
+    var map = { 's-t': function (v) { f.type = v; }, 's-v': function (v) { f.vibe = v; }, 's-b': function (v) { f.budget = +v; S.budget = f.budget; }, 's-d': function (v) { f.date = v; weatherLine(); }, 's-s': function (v) { f.setting = v; },
       's-e': function (v) { f.energy = +v; }, 's-r': function (v) { f.radius = +v; S.radius = f.radius; loadAround(); }, 's-o': function (v) { f.sort = v; }, 's-y': function (v) { f.season = !!+v; } };
     Object.keys(map).forEach(function (id) { var el = $('#' + id); if (el) el.onchange = function () { map[id](this.value); Store.save(); f.shown = 18; top5 = []; top5Seen = {}; after(); }; });
+  }
+
+  /* A sideways shelf of ideas, reshuffled once a day. */
+  function shelf(title, type, test) {
+    var list = window.CATALOG.filter(function (i) { return test(i) && allowed(i, { date: today, budget: S.budget, radius: S.radius, season: false }); })
+      .sort(function (a, b) { return hash(a.id + today) - hash(b.id + today); }).slice(0, 10);
+    return list.length ? '<div class="head"><h2>' + title + '</h2><a class="btn small" href="#/explore" data-preset="' + type + '">See all</a></div><div class="rail cards">' + list.map(card).join('') + '</div>' : '';
   }
 
   /* ---------- views ---------- */
@@ -194,7 +200,8 @@
     var hr = new Date().getHours();
     view.innerHTML = '<h1>' + (hr < 12 ? 'Good morning' : hr < 17 ? 'Good afternoon' : 'Good evening') + '</h1><p class="lede">' + (w ? esc(w.label) + ', ' + w.hi + '° today in ' : 'Ideas for ') + esc(S.loc.name) + '</p>' +
       '<div class="hero" data-open="' + esc(d.id) + '" role="button" tabindex="0">' + media(d, '') + heart(d) + '<div class="over"><span class="eyebrow">Today\'s date</span><h2>' + esc(d.title) + '</h2><p>' + esc(where(d)) + ' · ' + priceText(d) + '</p></div></div>' +
-      '<div class="quick"><a href="#/explore" data-preset="free">Free tonight</a><a href="#/explore" data-preset="home">Stay in</a><a href="#/nearby">Near me</a><a href="#/match">Swipe together</a></div>' +
+      '<div class="quick"><a href="#/explore" data-preset="free">Free tonight</a><a href="#/explore" data-preset="theme">Theme nights</a><a href="#/nearby">Near me</a><a href="#/match">Swipe together</a></div>' +
+      shelf('Dress up for it', 'theme', function (i) { return i.theme; }) + shelf('Free and different', 'free', function (i) { return i.unique && i.high === 0; }) +
       '<div class="head"><h2>Top 5 for you</h2><button class="btn small primary" id="shuf">Shuffle</button></div>' + filters(false) + '<div id="top5" class="list"></div>' +
       '<div class="head"><h2>Plan a whole night</h2><button class="btn small" id="mk">' + (plan ? 'Another' : 'Build one') + '</button></div><div id="plan" class="list"></div>';
     function paint5() {
@@ -209,7 +216,7 @@
     }
     $('#shuf').onclick = function () { shuffle5(); paint5(); };
     $('#mk').onclick = function () { buildNight(); this.textContent = 'Another'; paintPlan(); };
-    $$('[data-preset]').forEach(function (b) { b.onclick = function () { f.q = ''; f.vibe = ''; f.setting = 'auto'; f.date = today; if (b.dataset.preset === 'free') f.budget = 0; else { f.budget = S.budget; f.q = 'at home'; } }; });
+    $$('[data-preset]').forEach(function (b) { b.onclick = function () { f.q = ''; f.vibe = ''; f.setting = 'auto'; f.date = today; f.shown = 18; f.type = b.dataset.preset; f.budget = S.budget; }; });
     bind(V.home); paint5(); paintPlan(); loadImages(view);
   };
 
@@ -251,17 +258,24 @@
     var list = ev.filter(function (e) { if (evFilter.free && e.high !== 0) return false; if (evFilter.when === 'today') return e.date === today; if (evFilter.when === 'weekend') return e.date >= friday && e.date <= sunday; return true; });
     var kinds = nearby.map(function (i) { return i.kind; }).filter(function (k, n, a) { return a.indexOf(k) === n; }).sort();
     if (nearKind && kinds.indexOf(nearKind) < 0) nearKind = '';
-    var places = nearby.filter(function (i) { return (!nearKind || i.kind === nearKind) && miles(i) <= S.radius; });
+    var places = nearby.filter(function (i) { return (!nearKind || i.kind === nearKind) && (!nearFree || i.high === 0) && miles(i) <= S.radius; });
+    /* Mix the kinds, nearest of each first, so the row is not thirty parks. */
+    var turn = {}; places = places.map(function (i) { turn[i.kind] = (turn[i.kind] || 0) + 1; return [turn[i.kind], i]; }).sort(function (a, b) { return a[0] - b[0] || miles(a[1]) - miles(b[1]); }).map(function (x) { return x[1]; });
+    var town = S.loc.name.split(',')[0], st = (S.loc.name.split(',')[1] || '').trim();
+    function look(label, text) { return '<a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/search?q=' + encodeURIComponent(text + ' ' + S.loc.name) + '">' + label + '</a>'; }
     var q = encodeURIComponent('date ideas near ' + S.loc.name);
     view.innerHTML = '<h1>Near ' + esc(S.loc.name.split(',')[0]) + '</h1><p class="lede">Real places and events around you. <button class="link" data-where>Change location</button></p>' +
-      '<div class="head"><h2>Places to go</h2></div>' + (kinds.length ? '<div class="rail filters">' + select('nk', 'Kind of place', [['', 'All kinds']].concat(kinds.map(function (k) { return [k, k]; })), nearKind) + '</div>' : '') +
-      (places.length ? '<div class="rail cards">' + places.slice(0, 30).map(card).join('') + '</div><p class="meta">Swipe sideways. Map data from OpenStreetMap contributors.</p>' : '<div class="empty">' + (nearState === 'loading' ? 'Looking around you.' : nearState === 'error' ? 'The map service is busy. <button class="link" id="retry">Try again</button>' : 'No mapped date spots in this radius.') + '</div>') +
+      '<div class="head"><h2>Places to go</h2></div>' + (kinds.length ? '<div class="rail filters">' + select('nk', 'Kind of place', [['', 'All kinds']].concat(kinds.map(function (k) { return [k, k]; })), nearKind) + select('nf', 'Cost', [[0, 'Any cost'], [1, 'Free only']], +nearFree) + '</div>' : '') +
+      (places.length ? '<div class="rail cards">' + places.slice(0, 40).map(card).join('') + '</div><p class="meta">Swipe sideways. Map data from OpenStreetMap contributors.</p>' : '<div class="empty">' + (nearState === 'loading' ? 'Looking around you.' : nearState === 'error' ? 'The map service is busy. <button class="link" id="retry">Try again</button>' : 'No mapped date spots in this radius.') + '</div>') +
       (marks.length ? '<div class="head"><h2>Worth seeing</h2></div><div class="rail cards">' + marks.slice(0, 20).map(card).join('') + '</div><p class="meta">From Wikipedia. Check access and hours before you go.</p>' : '') +
+      '<div class="head"><h2>Free and offbeat around ' + esc(town) + '</h2></div><div class="rail">' + look('Free this week', 'free things to do this week') + look('Library events', 'public library events calendar') + look('Park district', 'park district free programs') + look('Hidden gems', 'weird unique hidden gems in') + look('Free concerts', 'free live music tonight') + look('Festivals', 'festivals this month') +
+      '<a class="btn small" target="_blank" rel="noopener" href="https://www.atlasobscura.com/search?q=' + encodeURIComponent(town + ' ' + st) + '">Atlas Obscura</a></div>' +
       '<div class="head"><h2>Events</h2></div><div class="rail filters">' + select('ew', 'Which days', [['all', 'All upcoming'], ['today', 'Today'], ['weekend', 'This weekend']], evFilter.when) + select('ef', 'Price', [[0, 'Any price'], [1, 'Free only']], +evFilter.free) + '</div>' +
       eventErrors.map(function (e) { return '<p class="error">' + esc(e) + '</p>'; }).join('') +
       (list.length ? '<div class="list">' + list.slice(0, 40).map(function (e) { return rowCard(e, 0, niceDate(e.date) + (e.time ? ', ' + niceTime(e.time) : '')); }).join('') + '</div>' : '<div class="empty">No calendar events here for that choice.' + (Live.key('ticketmasterKey') ? '' : ' Add a free Ticketmaster key on the Us tab to get concerts, sports and shows in any city.') + '</div>') +
       '<div class="head"><h2>Keep looking</h2></div><div class="rail"><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/search?q=' + q + '">Google</a><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' + q + '">Maps</a><a class="btn small" target="_blank" rel="noopener" href="https://www.eventbrite.com/d/online/all-events/?q=' + encodeURIComponent(S.loc.name) + '">Eventbrite</a><a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/search?q=' + encodeURIComponent('things to do this weekend ' + S.loc.name) + '">This weekend</a></div>';
     if ($('#nk')) $('#nk').onchange = function () { nearKind = this.value; V.nearby(); };
+    if ($('#nf')) $('#nf').onchange = function () { nearFree = !!+this.value; V.nearby(); };
     $('#ew').onchange = function () { evFilter.when = this.value; V.nearby(); };
     $('#ef').onchange = function () { evFilter.free = !!+this.value; V.nearby(); };
     if ($('#retry')) $('#retry').onclick = function () { loadAround(); V.nearby(); };
@@ -396,11 +410,12 @@
       '<dt>Cost</dt><dd>' + priceText(i) + (i.note ? '<div class="meta">' + esc(i.note) + '</div>' : '') + '</dd>' + (i.date ? '<dt>When</dt><dd>' + esc(niceDate(i.date) + (i.time ? ', ' + niceTime(i.time) : ', time on listing')) + '</dd>' : '') +
       '<dt>Where</dt><dd>' + esc([i.venue, i.atHome || i.anywhere ? '' : where(i)].filter(Boolean).join(', ')) + '</dd>' + (i.rating ? '<dt>Rating</dt><dd>' + i.rating.toFixed(1) + ' from ' + (+i.ratingCount || 0) + ' Google reviews</dd>' : '') +
       (i.openNow != null ? '<dt>Right now</dt><dd>' + (i.openNow ? 'Open' : 'Closed') + '</dd>' : '') + (i.hours ? '<dt>Hours</dt><dd>' + i.hours.map(esc).join('<br>') + '</dd>' : '') + '<dt>Vibe</dt><dd>' + esc((i.vibes || []).join(', ')) + '</dd></dl>' +
+      (i.how ? '<dl class="facts how"><dt>Wear</dt><dd>' + esc(i.how.dress) + '</dd><dt>Eat</dt><dd>' + esc(i.how.eat) + '</dd><dt>Play</dt><dd>' + esc(i.how.listen) + '</dd></dl><div><span class="eyebrow">The plan</span><ol class="steps">' + (i.how.steps || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></div>' : '') +
       (i.reviewNote ? '<p class="review">' + esc(i.reviewNote) + '</p>' : '') + (i.reviews || []).map(function (r) { return '<div class="review"><strong>' + esc(r.by) + '</strong> <span class="meta">' + (+r.stars) + '/5, ' + esc(r.when) + '</span><p>' + esc(r.text) + '</p></div>'; }).join('') +
       '<div class="row">' + (site ? '<a class="btn primary" href="' + esc(site) + '" target="_blank" rel="noopener">' + (i.date ? 'Event page' : 'Website') + '</a>' : !i.atHome ? '<a class="btn primary" href="https://www.google.com/search?q=' + q + '" target="_blank" rel="noopener">Search the web</a>' : '') +
       (!i.atHome ? '<a class="btn" href="https://www.google.com/maps/search/?api=1&query=' + q + '" target="_blank" rel="noopener">' + (i.anywhere ? 'Find near me' : 'Map and reviews') + '</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=' + q + '" target="_blank" rel="noopener">Directions</a>' : '') + '</div>' +
       '<div class="row"><button class="btn" id="sv">' + (saved ? 'Remove from saved' : 'Save') + '</button><button class="btn" id="did">We did this</button><button class="btn ghost" id="sh">Share</button>' + '<button class="btn ghost" id="cal">Add to calendar</button>' + '</div>' +
-      '<p class="meta">' + status + (i.photoBy ? ' Photo: ' + esc(i.photoBy) + ', via Google.' : i.wiki ? ' Photo may be representative.' : '') + '</p></div>');
+      '<p class="meta">' + status + '<span data-credit="' + esc(i.id) + '"></span></p></div>');
     loadImages(sheet);
     $('#sv').onclick = function () { if (S.saved[i.id]) delete S.saved[i.id]; else S.saved[i.id] = Store.slim(i); Store.save(); toast(S.saved[i.id] ? 'Saved' : 'Removed'); sheet.close(); route(); };
     $('#did').onclick = function () { logForm(i); };
@@ -444,14 +459,14 @@
       Places.search(h).then(function (x) { S.home = x; Store.save(); setLoc(x); }).catch(function (e) { toast(e.message); });
     };
     $('#sk').onclick = function () { S.keys = { ticketmasterKey: $('#k1').value.trim(), googlePlacesKey: $('#k2').value.trim(), anthropic: $('#k3').value.trim() }; S.model = $('#md').value; Store.save(); toast('Keys saved'); loadLive(); };
-    $('#ex').onclick = function () { var o = Object.assign({}, S); delete o.keys; delete o.imgCache; var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o)], { type: 'application/json' })); a.download = 'date-night-backup.json'; a.click(); };
+    $('#ex').onclick = function () { var o = Object.assign({}, S); delete o.keys; var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(o)], { type: 'application/json' })); a.download = 'date-night-backup.json'; a.click(); };
     $('#im').onchange = function () {
       var file = this.files[0]; if (!file) return;
       file.text().then(function (txt) {
         var o = JSON.parse(txt); if (!Array.isArray(o.history) || typeof o.saved !== 'object') throw new Error();
         var ids = {}; S.history.forEach(function (h) { ids[h.id] = 1; });
         o.history = S.history.concat(o.history.filter(function (h) { return h && h.item && !ids[h.id]; })); o.saved = Object.assign({}, o.saved, S.saved); o.likes = Object.assign({}, o.likes, S.likes);
-        delete o.keys; delete o.imgCache; Store.replace(o); theme(); toast('Imported'); V.us();
+        delete o.keys; Store.replace(o); theme(); toast('Imported'); V.us();
       }).catch(function () { toast('That file is not a Date Night backup'); });
     };
   };
@@ -475,7 +490,7 @@
   function loadAround() {
     var mine = ++run, loc = S.loc; nearState = 'loading';
     Places.around(loc, S.radius).then(function (r) { if (mine !== run) return; nearby = r.map(reg); nearState = 'ok'; refresh(); }).catch(function () { if (mine !== run) return; nearState = 'error'; refresh(); });
-    Places.landmarks(loc).then(function (r) { if (mine !== run) return; marks = r.map(reg); refresh(); }).catch(function () {});
+    Places.landmarks(loc, S.radius).then(function (r) { if (mine !== run) return; marks = r.map(reg); refresh(); }).catch(function () {});
   }
   function loadLive() {
     loadedAt = Date.now(); eventErrors = []; forecast = []; ticketed = [];
@@ -494,6 +509,6 @@
   document.addEventListener('visibilitychange', function () { if (!document.hidden && Date.now() - loadedAt > 9e5) { var old = today; today = iso(new Date()); if (f.date === old) f.date = today; if (old !== today) { top5 = []; plan = null; } loadLive(); locate(); refresh(); } });
   $('#wx').onclick = locationSheet;
   theme();
-  fetch('data/photos.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (p) { photos = p; route(); loadLive(); locate(S.follow === undefined); });
+  route(); loadLive(); locate(S.follow === undefined);
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(function () {});
 })();
