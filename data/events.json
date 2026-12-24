@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-23T21:30:00Z",
+ "updated": "2026-12-24T17:44:06Z",
  "events": [
-  {
-   "id": "db-2026-12-23-0",
-   "title": "Full Moon Vibrational Sound Healing",
-   "date": "2026-12-23",
-   "time": "19:30",
-   "venue": "Light of the World Yoga, 11 N Batavia Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/full-moon-vibrational-sound-healing-16/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 30,
-   "high": 30,
-   "priceText": "$30 per person"
-  },
   {
    "id": "db-2026-12-25-1",
    "title": "I Heard the Bowls on Christmas Night",
@@ -191,18 +177,19 @@
    "priceText": "$20 per person"
   },
   {
-   "id": "bpd-1231",
+   "id": "ev-4cf7b90a733f",
    "title": "Basketball Open Gym during Winter Break",
    "date": "2026-12-31",
    "time": "09:00",
-   "venue": "Civic Center, 327 W Wilson St",
+   "venue": "Civic Center, 327 W. Wilson Street, Batavia, IL, 60510",
    "town": "Batavia",
    "url": "https://bataviaparks.org/event/basketball-open-gym-during-winter-break-2/",
    "source": "parks",
-   "low": 5,
-   "high": 5,
-   "priceText": "$5 per person",
-   "desc": "Batavia Park District open gym. Ages 13 and younger need a parent."
+   "desc": "Stop by and play some hoops during the winter break. Open Gym Basketball is at the Civic Center on Dec. 21 and Dec. 31. Open for all ages Cost: $5 per person Note: ages 13 and younger will need a parent",
+   "low": 5.0,
+   "high": 5.0,
+   "priceText": "$5 per person (from the listing)",
+   "image": "https://bataviaparks.org/wp-content/uploads/2026/08/Summer-Basketball-Camp-2.jpg"
   },
   {
    "id": "db-2026-12-31-15",
