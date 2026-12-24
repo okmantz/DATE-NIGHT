@@ -7,21 +7,24 @@ A couples date picker for GitHub Pages. No build step, no server.
 2. Settings, Pages: deploy from branch `main`, folder `/ (root)`.
 3. Actions tab: open **Update local events** and choose **Run workflow** once. It then runs twice a day.
    If the push step is refused: Settings, Actions, General, Workflow permissions, **Read and write**.
-4. On each phone, open the site and use **Add to Home Screen**.
+4. Actions tab: open **Get date photos** and choose **Run workflow**. It collects pictures from venue websites and Wikipedia.
+5. Optional, for AI photos: add the secret `POLLINATIONS_API_KEY` (from enter.pollinations.ai), or `CF_ACCOUNT_ID` and `CF_API_TOKEN` (Cloudflare Workers AI), under Settings, Secrets and variables, Actions. Run the workflow again.
+6. On each phone, open the site, allow location, and use **Add to Home Screen**.
 
 ## Where the information comes from
 | What | Source | Key |
 |---|---|---|
 | Local events | Batavia MainStreet and Park District calendars, refreshed by GitHub Actions | none |
 | Weather | Open-Meteo | none |
-| Nearby venues | OpenStreetMap | none |
+| Nearby venues and landmarks | OpenStreetMap, Wikipedia | none |
+| Town name from GPS, ZIP lookup | BigDataCloud, Zippopotam | none |
 | Photos | Wikipedia (representative, not the exact venue) | none |
 | Concerts, sports, theatre | Ticketmaster | free |
 | Ratings, reviews, hours, venue photos | Google Places | billing account |
 | Open-ended web search | Claude API with web search | paid per use |
 | Curated ideas | `js/data.js`, checked December 2026 | none |
 
-Prices in `js/data.js` change. Entries without a source check are labeled as estimates in the app.
+Prices in `js/data.js` change. Entries without a source check, including everything in `js/data-more.js`, are estimates.
 
 ## Keys
 Enter them on the Profile page (stored on that device only). To share a Ticketmaster or

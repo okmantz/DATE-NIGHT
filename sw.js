@@ -1,7 +1,7 @@
 /* Network first, so updates and fresh events show immediately; cache is the offline fallback. */
-var CACHE = 'datenight-v1';
+var CACHE = 'datenight-v2';
 self.addEventListener('install', function (e) {
-  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(['./', 'index.html', 'css/styles.css', 'js/config.js', 'js/data.js', 'js/store.js', 'js/live.js', 'js/app.js', 'data/events.json']); }).then(function () { return self.skipWaiting(); }));
+  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(['./', 'index.html', 'css/styles.css', 'js/config.js', 'js/data.js', 'js/data-more.js', 'js/places.js', 'js/store.js', 'js/live.js', 'js/app.js', 'data/events.json', 'data/photos.json']); }).then(function () { return self.skipWaiting(); }));
 });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (k) { return Promise.all(k.filter(function (n) { return n.indexOf('datenight-') === 0 && n !== CACHE; }).map(function (n) { return caches.delete(n); })); }).then(function () { return self.clients.claim(); }));
