@@ -2,12 +2,13 @@
   var KEY = 'datenight.v1';
   var C = window.CONFIG;
   var defaults = { names: C.partners.slice(), home: C.home, budget: 60, radius: 30, theme: 'dark', keys: {}, model: 'claude-haiku-5-5',
-    saved: {}, history: [], likes: {}, imgCache: {} };
+    saved: {}, history: [], likes: {}, imgCache: {}, seenDaily: {} };
+  // loc = where to search right now; follow = track the phone's location (undefined until first asked)
   var state;
   try { state = Object.assign({}, defaults, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { state = Object.assign({}, defaults); }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
   function slim(i) {
-    var o = {}; ['id','title','vibes','low','high','energy','setting','town','lat','lon','venue','url','wiki','desc','note','source','date','time','image','verified','atHome','anywhere','months'].forEach(function (k) { if (i[k] !== undefined && i[k] !== '' && i[k] !== null) o[k] = i[k]; });
+    var o = {}; ['id','title','vibes','low','high','energy','setting','town','lat','lon','venue','url','wiki','desc','note','source','date','time','image','verified','atHome','anywhere','months','like','kind'].forEach(function (k) { if (i[k] !== undefined && i[k] !== '' && i[k] !== null) o[k] = i[k]; });
     if (o.source === 'google') { delete o.image; delete o.desc; }   // Google content is not stored
     return o;
   }
