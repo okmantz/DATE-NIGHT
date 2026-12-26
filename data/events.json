@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-26T01:10:49Z",
+ "updated": "2026-12-26T16:51:39Z",
  "events": [
-  {
-   "id": "db-2026-12-25-1",
-   "title": "I Heard the Bowls on Christmas Night",
-   "date": "2026-12-25",
-   "time": "20:00",
-   "venue": "Light of the World Yoga, 11 N Batavia Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/i-heard-the-bowls-on-christmas-night/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 20,
-   "high": 20,
-   "priceText": "$20 per person"
-  },
   {
    "id": "db-2026-12-26-2",
    "title": "Indoor Market",
