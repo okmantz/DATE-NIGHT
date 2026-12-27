@@ -1,67 +1,6 @@
 {
- "updated": "2026-12-27T00:47:15Z",
+ "updated": "2026-12-27T17:22:57Z",
  "events": [
-  {
-   "id": "db-2026-12-26-2",
-   "title": "Indoor Market",
-   "date": "2026-12-26",
-   "time": "09:00",
-   "venue": "Sturdy Shelter Brewing, 10 S Shumway Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/indoor-market-5/2026-12-26/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar."
-  },
-  {
-   "id": "db-2026-12-26-3",
-   "title": "Chess Club",
-   "date": "2026-12-26",
-   "time": "14:00",
-   "venue": "Sturdy Shelter Brewing, 10 S Shumway Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/chess-club-2/2026-12-26/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar."
-  },
-  {
-   "id": "db-2026-12-26-4",
-   "title": "Stand-Up: Vik Pandya",
-   "date": "2026-12-26",
-   "time": "19:00",
-   "venue": "The Comedy Vault, 18 E Wilson St",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/stand-up-vik-pandya-2/2026-12-26/1/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar."
-  },
-  {
-   "id": "db-2026-12-26-5",
-   "title": "Late Night Vibrational Sound Healing",
-   "date": "2026-12-26",
-   "time": "20:00",
-   "venue": "Light of the World Yoga, 11 N Batavia Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/late-night-vibrational-sound-healing-22/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 20,
-   "high": 20,
-   "priceText": "$20 per person"
-  },
-  {
-   "id": "db-2026-12-26-6",
-   "title": "Live Music Fireside: Chad Watson",
-   "date": "2026-12-26",
-   "time": "21:00",
-   "venue": "Sidecar Supper Club, 12 N River St",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/live-music-fireside-chad-watson-4/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 0,
-   "high": 0,
-   "priceText": "Free, no cover"
-  },
   {
    "id": "db-2026-12-27-7",
    "title": "Morning Meditation, Gentle Yoga and Sound Healing",
