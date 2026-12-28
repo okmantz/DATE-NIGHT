@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-28T01:05:04Z",
+ "updated": "2026-12-28T21:29:55Z",
  "events": [
-  {
-   "id": "db-2026-12-27-7",
-   "title": "Morning Meditation, Gentle Yoga and Sound Healing",
-   "date": "2026-12-27",
-   "time": "10:00",
-   "venue": "Light of the World Yoga, 11 N Batavia Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/morning-meditation-gentle-yoga-sound-healing-14/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 20,
-   "high": 20,
-   "priceText": "$20 per person"
-  },
-  {
-   "id": "db-2026-12-27-8",
-   "title": "Bluegrass Sunday",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "venue": "Sidecar Supper Club, 12 N River St",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/bluegrass-sunday-22/2026-12-27/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 0,
-   "high": 0,
-   "priceText": "Free, no cover"
-  },
   {
    "id": "db-2026-12-28-9",
    "title": "Drop-in Euchre",
