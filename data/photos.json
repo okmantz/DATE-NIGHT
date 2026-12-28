@@ -783,6 +783,622 @@
   "from": "Wikimedia Commons",
   "hash": "c6cfe9e8e8f0f8f8"
  },
+ "u-halloween": {
+  "src": "assets/photos/u-halloween.webp",
+  "uid": "commons:117893384",
+  "by": "Petful from New York City, USA, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lobster_Dog..._It%27s_What%27s_for_Dinner_(8126546425).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b69a99f9b9e78ddc"
+ },
+ "u-nye": {
+  "src": "assets/photos/u-nye.webp",
+  "uid": "commons:11977163",
+  "by": "Ramesh NG, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sparklers_at_Diwali_2010.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "ae2e96d6d8c898d8"
+ },
+ "u-silent": {
+  "src": "assets/photos/u-silent.webp",
+  "uid": "commons:90007240",
+  "by": "Wikimedia Commons, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Print,_trade-card_(BM_Heal,28.84).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d2d0c8aae273656e"
+ },
+ "u-radio": {
+  "src": "assets/photos/u-radio.webp",
+  "uid": "commons:35191705",
+  "by": "Joe Haupt from USA, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Vintage_Little_Wonder_Microphone,_Attach_It_To_Your_Radio,_%22Latest_Radio_Sensation,_Broadcast_Over_Your_Own_Radio,_Talk-Sing-Play,_Impersonate_Your_Radio_Favorites%22,_Circa_1930s_(9758965504).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e6632309899b94e4"
+ },
+ "u-tourist": {
+  "src": "assets/photos/u-tourist.webp",
+  "uid": "commons:8926839",
+  "by": "Diliff, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:London_Tourists_and_map_-_Dec_2009.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "a7273b31744d51cc"
+ },
+ "f-library-pick": {
+  "src": "assets/photos/f-library-pick.webp",
+  "uid": "commons:180683987",
+  "by": "Palm Beach Police Department, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:GX-230_-_Cozy_library_with_bookshelves_wooden_desk_striped_armchairs_and_warm_lighting_creating_a_serene_reading_nook.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f8de56594949c0f8"
+ },
+ "f-snow-walk": {
+  "src": "assets/photos/f-snow-walk.webp",
+  "uid": "commons:79427992",
+  "by": "Matheus Hobold Sovernigo, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mount_Field_National_Park_Snowy_Night.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "42b090c8cbea7f06"
+ },
+ "f-trail-new": {
+  "src": "assets/photos/f-trail-new.webp",
+  "uid": "commons:72720454",
+  "by": "U.S. Forest Service- Pacific Northwest Region, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Accessible_Trail_Hikers,_Gifford_Pinchot_National_Forest_(36169806742).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e1e04233a2a9a6b3"
+ },
+ "f-train-watch": {
+  "src": "assets/photos/f-train-watch.webp",
+  "uid": "commons:124586022",
+  "by": "DiscoA340, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Airplane_Taking-off_at_CDG.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b1a1a23a727a6242"
+ },
+ "f-instore": {
+  "src": "assets/photos/f-instore.webp",
+  "uid": "commons:19177846",
+  "by": "Satoriforsale, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Case_Mayfield_@_Velvet_Music_(Record_Store_Day_2012).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "53595cce864e4a00"
+ },
+ "f-map": {
+  "src": "assets/photos/f-map.webp",
+  "uid": "commons:1417142",
+  "by": "Gerard van Schagen, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "b271acc69acc31b7"
+ },
+ "f-pantry": {
+  "src": "assets/photos/f-pantry.webp",
+  "uid": "commons:186505404",
+  "by": "Shixart1985, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Person_examines_a_jar_of_spice_on_a_wooden_shelf_in_a_kitchen_pantry_during_daytime_in_a_cozy_home_setting.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e5e9e73138317b7b"
+ },
+ "x-bread": {
+  "src": "assets/photos/x-bread.webp",
+  "uid": "commons:194319884",
+  "by": "Shixart1985, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Baker_woman%27s_hands_kneading_bread_dough.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e8cc4849e9a4a4bc"
+ },
+ "x-icecream": {
+  "src": "assets/photos/x-icecream.webp",
+  "uid": "commons:133924743",
+  "by": "Missvain, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sweet_Scoops_Ice_Cream_-_July_2023_-_Sarah_Stierch.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8ccccccccdcdcff3"
+ },
+ "x-pickle": {
+  "src": "assets/photos/x-pickle.webp",
+  "uid": "commons:133555787",
+  "by": "SJasminum, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Food_preparation_of_chicken_longganisa,_pickled_vegetables_Spanish_style_sardines_04.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3d6d4d0f251703c6"
+ },
+ "x-lego-store": {
+  "src": "assets/photos/x-lego-store.webp",
+  "uid": "commons:194795833",
+  "by": "PattayaPatrol, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:DFC_0798_Close-up_of_illuminated_arcade_claw_machines_with_glowing_joysticks_and_neon_accents.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c0939888e5a5e5a6"
+ },
+ "x-kintsugi": {
+  "src": "assets/photos/x-kintsugi.webp",
+  "uid": "commons:64104800",
+  "by": "Unknown artistUnknown artist, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Bowl,_19th_century_(CH_18345219).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f0f170d4d0e0d00"
+ },
+ "x-geode": {
+  "src": "assets/photos/x-geode.webp",
+  "uid": "commons:53102987",
+  "by": "CEphoto, Uwe Aranas, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Geode-with-encrustation-of-quartz-crystals-on-a-base-of-limonite-01.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f17274b3f9cccec"
+ },
+ "h-pasta": {
+  "src": "assets/photos/h-pasta.webp",
+  "uid": "commons:62121423",
+  "by": "davide ragusa davideragusa, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Homemade_fresh_pasta_(spaghetti)_by_Camille_(Unsplash).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f87a7b7a7b296f67"
+ },
+ "h-churros": {
+  "src": "assets/photos/h-churros.webp",
+  "uid": "commons:32147073",
+  "by": "Alpha, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Churros_for_two_with_Dark_Chocolate_and_Dulce_de_Leche_dipping_sauce_-_Chocolateria_San_Churro_AUD13.90_%2B_flash.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "fd6562b48a8e77e6"
+ },
+ "h-board": {
+  "src": "assets/photos/h-board.webp",
+  "uid": "commons:203901522",
+  "by": "Myotus, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Charcuterie_board-01.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "953b4f696b1d4e2a"
+ },
+ "h-podcast": {
+  "src": "assets/photos/h-podcast.webp",
+  "uid": "commons:190543942",
+  "by": "Myotus, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Microphones_in_SPNN_Podcast_studio.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "72e3e56d7c7d080a"
+ },
+ "h-snow": {
+  "src": "assets/photos/h-snow.webp",
+  "uid": "commons:97034177",
+  "by": "Department of Agriculture. Weather Bureau. Central Regional , Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Girl_Building_Snowman_in_Yard_-_DPLA_-_15eacd86b76dd6b17469e06f49643359.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "86819397a7a6b4b0"
+ },
+ "ifly": {
+  "src": "assets/photos/ifly.webp",
+  "uid": "commons:38868543",
+  "by": "Mini1300, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Airspace_Indoor_Skydiving_de_Gosselies_-_Ext%C3%A9rieur_1.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "878b0307cecece78"
+ },
+ "balloon-free": {
+  "src": "assets/photos/balloon-free.webp",
+  "uid": "commons:42656488",
+  "by": "MusikAnimal, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_at_sunrise_over_Cappadocia,_Turkey.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "f8feecfcf8fcf8f8"
+ },
+ "funway-skate": {
+  "src": "assets/photos/funway-skate.webp",
+  "uid": "commons:68391695",
+  "by": "Another Believer, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Oaks_Park_Roller_Skating_Rink,_2018_-_1.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8387068341c3830"
+ },
+ "openmic": {
+  "src": "assets/photos/openmic.webp",
+  "uid": "commons:194124910",
+  "by": "WarmaFiesta, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wiki_Club_SATI_Open_Mic_5_004.png",
+  "from": "Wikimedia Commons",
+  "hash": "71f0e8513e1d8d0f"
+ },
+ "kayak-bat": {
+  "src": "assets/photos/kayak-bat.webp",
+  "uid": "commons:21410163",
+  "by": "Charles Knowles from Meridian Idaho, USA, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Payette_River_Long_Exposure.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "ccc5d0d8c581ec26"
+ },
+ "millrace": {
+  "src": "assets/photos/millrace.webp",
+  "uid": "commons:100693746",
+  "by": "4RB, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tandem_bicycle_red.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d88c355514212560"
+ },
+ "rocknlights": {
+  "src": "assets/photos/rocknlights.webp",
+  "uid": "commons:54081560",
+  "by": "Official U.S. Navy Page from United States of America, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:U.S._Navy_ships_are_decorated_for_Christmas._(16063777896).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "30625858003000"
+ },
+ "arboretum": {
+  "src": "assets/photos/arboretum.webp",
+  "uid": "commons:44648533",
+  "by": "Acabashi, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Autumn_trees_Beale_Arboretum_West_Lodge_Park_-_Hadley_Wood_Enfield_London.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d0cdccc95b35acec"
+ },
+ "ice-free": {
+  "src": "assets/photos/ice-free.webp",
+  "uid": "commons:122871782",
+  "by": "HendrixHammer, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Outdoor_ice_skating_in_Sweden.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e0f0f139695cbcb0"
+ },
+ "market": {
+  "src": "assets/photos/market.webp",
+  "uid": "commons:126941062",
+  "by": "Donald Trung Quoc Don (Ch\u1eef H\u00e1n: \u5fb5\u570b\u55ae) - Wikimedia Commons - \u00a9, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Winter-Fair,_Charlois,_Rotterdam_(2022)_100.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "ef7b5983c6efe3e3"
+ },
+ "artinstitute": {
+  "src": "assets/photos/artinstitute.webp",
+  "uid": "commons:153464294",
+  "by": "Petar Milo\u0161evi\u0107, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Museum_of_contemporary_art,_Belgrade_(%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D1%81%D0%B0%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d5d62a16d488d4d0"
+ },
+ "anderson": {
+  "src": "assets/photos/anderson.webp",
+  "uid": "commons:148680448",
+  "by": "W.carter, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Koi_in_a_garden_pond_in_Tuntorp_3.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "bcf7e3f3f2e0e1f3"
+ },
+ "escape": {
+  "src": "assets/photos/escape.webp",
+  "uid": "commons:81613791",
+  "by": "Hudson Bloom, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Escape_Room_-_%22The_Expedition%22_(Escape_Quest_Bethesda).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "5662627173f1b133"
+ },
+ "golf-sim": {
+  "src": "assets/photos/golf-sim.webp",
+  "uid": "commons:17775120",
+  "by": "Ohconfucius, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Indoor_golf_simulator.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "fcfc9c189e9f6370"
+ },
+ "glass": {
+  "src": "assets/photos/glass.webp",
+  "uid": "commons:106211802",
+  "by": "istolethetv, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Artisan_(41167399771).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "4c6c7e1e9ed79e9e"
+ },
+ "fermilab": {
+  "src": "assets/photos/fermilab.webp",
+  "uid": "commons:69178875",
+  "by": "USFWS Mountain-Prairie, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Bison_on_Ordway_Prairie_The_Nature_Conservancy_Sand_Lake_WMD_(12938308753).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "9bd376e7dac2e417"
+ },
+ "photowalk": {
+  "src": "assets/photos/photowalk.webp",
+  "uid": "commons:95135002",
+  "by": "Pedro Ribeiro Sim\u00f5es from Lisboa, Portugal, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Couple_evaluating_the_photography_(50326865116).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f1f1b0d0ce0c24c2"
+ },
+ "volunteer": {
+  "src": "assets/photos/volunteer.webp",
+  "uid": "commons:87904267",
+  "by": "United States Senate - The Office of Mazie Hirono, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Mazie_Hirono_with_Hawaii_Food_Bank_volunteers.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8e9e981c9cec500c"
+ },
+ "wolves": {
+  "src": "assets/photos/wolves.webp",
+  "uid": "commons:80245328",
+  "by": "Kyvuh, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Yost_Ice_Arena,_Michigan_Ice_Hockey_Game_During_Intermission.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "86e2e8f0e1b2b2b6"
+ },
+ "gamenight": {
+  "src": "assets/photos/gamenight.webp",
+  "uid": "commons:92089181",
+  "by": "Eamonn O'Mahony, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ivory_Game_Piece_with_Figures.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f0f4f0f2f0f0e4d"
+ },
+ "letters": {
+  "src": "assets/photos/letters.webp",
+  "uid": "commons:110070921",
+  "by": "CIPHR Connect, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Handwritten_Letter_of_Resignation.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8f8fc2e2f0b88c1c"
+ },
+ "dreamtrip": {
+  "src": "assets/photos/dreamtrip.webp",
+  "uid": "commons:120642628",
+  "by": "Kritzolina, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tapas_in_Barcelona_02.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c6c7cbcbcb4b5733"
+ },
+ "firepit": {
+  "src": "assets/photos/firepit.webp",
+  "uid": "commons:121627166",
+  "by": "MikeVdP, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Opening_Campfire_at_Camp_Mather_in_2022.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "383878f0b02260c6"
+ },
+ "n-dimsum": {
+  "src": "assets/photos/n-dimsum.webp",
+  "uid": "commons:99796491",
+  "by": "Mshuang2, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Three_dim_sum_in_steamer_basket.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "79e6e6e66c70330f"
+ },
+ "n-steak": {
+  "src": "assets/photos/n-steak.webp",
+  "uid": "commons:48226831",
+  "by": "Kim, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Steakhouse_dinner.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "4bce63711989cb87"
+ },
+ "n-dessert": {
+  "src": "assets/photos/n-dessert.webp",
+  "uid": "commons:65949991",
+  "by": "Misaochan2, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Dessert_cafe_in_Brisbane.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "2c9b9b9a4a6e5c08"
+ },
+ "n-orchard": {
+  "src": "assets/photos/n-orchard.webp",
+  "uid": "commons:177274932",
+  "by": "Digihum, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Apple_picking_time_at_Wincheap_Orchards.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "7e796a65b178aeb6"
+ },
+ "n-berry": {
+  "src": "assets/photos/n-berry.webp",
+  "uid": "commons:125976205",
+  "by": "Jeff Buck, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Strawberry_Picking_at_Holt_-_geograph.org.uk_-_4052050.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c88820e8e0c8fcfc"
+ },
+ "n-distill": {
+  "src": "assets/photos/n-distill.webp",
+  "uid": "commons:115621516",
+  "by": "Andrew Abbott, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Copper_still_at_Glenfarclas_distillery_-_geograph.org.uk_-_3237457.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "80fb9c3cf7f20608"
+ },
+ "n-hike": {
+  "src": "assets/photos/n-hike.webp",
+  "uid": "commons:89910775",
+  "by": "CarolynCapillo, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hikers_watching_sunrise_at_Mount_Pulag_summit.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "a292c05838600400"
+ },
+ "n-conservatory": {
+  "src": "assets/photos/n-conservatory.webp",
+  "uid": "commons:28227329",
+  "by": "Fatamorgana2121, CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sonnenberg_Gardens_Greenhouse_Conservatory_Complex_-_Palm_House.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "82e0c798101020e1"
+ },
+ "n-lighthouse": {
+  "src": "assets/photos/n-lighthouse.webp",
+  "uid": "commons:93211401",
+  "by": "Gordon Leggett, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2016-11-13_01_Kjeungskj%C3%A6r_Lighthouse,_S%C3%B8r-Tr%C3%B8ndelag,_Norway.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b99f96b5971d3dca"
+ },
+ "n-raft": {
+  "src": "assets/photos/n-raft.webp",
+  "uid": "commons:107825822",
+  "by": "Michael Stokes, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tubing_Lehigh_River_Pennsylvania_2020.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f0e09cbcedb070aa"
+ },
+ "n-park": {
+  "src": "assets/photos/n-park.webp",
+  "uid": "commons:147688024",
+  "by": "Ganesh Mohan T, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Roller_coaster_at_Kozhikode.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "3173f3b18191cb66"
+ },
+ "n-snowshoe": {
+  "src": "assets/photos/n-snowshoe.webp",
+  "uid": "commons:60404298",
+  "by": "Forest Service, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Snowshoeing_at_Frog_Lake,_Mt_Hood_National_Forest_(23401468173).jpg",
+  "from": "Wikimedia Commons",
+  "hash": "7878727260e868c8"
+ },
+ "n-vr": {
+  "src": "assets/photos/n-vr.webp",
+  "uid": "commons:147920786",
+  "by": "FloppaIng\u00e9nieur, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "786646f6e4a48004"
+ },
+ "n-discgolf": {
+  "src": "assets/photos/n-discgolf.webp",
+  "uid": "commons:111519282",
+  "by": "Eli Duke, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Antarctica_-_South_Pole_Junk_Yard_-_Disc_golf_basket.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e41a530d9997eefa"
+ },
+ "n-tennis": {
+  "src": "assets/photos/n-tennis.webp",
+  "uid": "commons:77047003",
+  "by": "Kgbo, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Busts_of_tennis_players_at_Queensland_Tennis_Centre_02.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b38e1a7961637393"
+ },
+ "n-darts": {
+  "src": "assets/photos/n-darts.webp",
+  "uid": "commons:132784423",
+  "by": "Donald Trung Quoc Don (Ch\u1eef H\u00e1n: \u5fb5\u570b\u55ae) - Wikimedia Commons - \u00a9, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hague_5,_The_Hague_(2023)_04.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f5e5ececeedfd63e"
+ },
+ "n-potterypaint": {
+  "src": "assets/photos/n-potterypaint.webp",
+  "uid": "commons:35253902",
+  "by": "Jason Scott, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:IA_Light_Painting_Ceramic_3.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "b3189cccd8dccc59"
+ },
+ "n-thrift": {
+  "src": "assets/photos/n-thrift.webp",
+  "uid": "commons:203997437",
+  "by": "Alexis Jazz, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Make_an_Offer_Shoppe_thrift_store_exterior.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "67c52525676f6d67"
+ },
+ "n-plants": {
+  "src": "assets/photos/n-plants.webp",
+  "uid": "commons:196605109",
+  "by": "Shixart1985, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Person_enjoying_a_moment_of_relaxation_while_shopping_for_plants_in_a_nursery.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c260e2b2d0d27ae7"
+ },
+ "n-history": {
+  "src": "assets/photos/n-history.webp",
+  "uid": "commons:151533006",
+  "by": "Harrison Keely, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Wilson_Log_House_is_a_historic_home_in_Macon_County,_North_Carolina_near_Highlands._02.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "a49a50d2d25150f0"
+ },
+ "n-foodtour": {
+  "src": "assets/photos/n-foodtour.webp",
+  "uid": "commons:87915957",
+  "by": "choi kwangmo, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:20180413_215356Nguy%E1%BB%85n_Hu%E1%BB%87_Walking_Street.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "e2e9d9d141c0e9c8"
+ },
+ "n-aquarium": {
+  "src": "assets/photos/n-aquarium.webp",
+  "uid": "commons:533725",
+  "by": "Diliff, CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Georgia_Aquarium_-_Ocean_Voyager_Tunnel_Jan_2006.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "93c6c20c7c7efaf5"
+ },
+ "n-zoo": {
+  "src": "assets/photos/n-zoo.webp",
+  "uid": "commons:14453265",
+  "by": "Eddau, CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Negev_Zoo_IMG_1095.JPG",
+  "from": "Wikimedia Commons",
+  "hash": "9e3135340d67dfbd"
+ },
+ "n-theatre": {
+  "src": "assets/photos/n-theatre.webp",
+  "uid": "commons:146134391",
+  "by": "Harrison Keely, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:A_catwalk_for_stage_lighting_above_the_auditorium_of_a_community_theatre.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "eceee4ecfcf4f0e4"
+ },
+ "n-broadway": {
+  "src": "assets/photos/n-broadway.webp",
+  "uid": "commons:134583945",
+  "by": "KRNewfoundland&amp;Labrador, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Let%27s_Dance!_The_Musical_Showcase1.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "69747478e8cacae8"
+ },
+ "n-silent": {
+  "src": "assets/photos/n-silent.webp",
+  "uid": "commons:77886295",
+  "by": "Edinia, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Silent_Disco_in_Bielefeld.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "d43474e4e0c48484"
+ },
+ "n-ballgame": {
+  "src": "assets/photos/n-ballgame.webp",
+  "uid": "commons:68841608",
+  "by": "Yauchi, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fukushima_Azuma_Baseball_Stadium_180408.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "a9e4eee9c12800"
+ },
+ "n-highschool": {
+  "src": "assets/photos/n-highschool.webp",
+  "uid": "commons:174892299",
+  "by": "G. Edward Johnson, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cougar_Stadium_Catoctin_High_School_Thurmont_MD_2025-08-31_14-05-19.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "f8e1c880fe800080"
+ },
+ "n-cabin": {
+  "src": "assets/photos/n-cabin.webp",
+  "uid": "commons:34430587",
+  "by": "Wikimedia Commons, Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:EAST_(FIREPLACE)_WALL_INTERIOR_SHOWING_ORIGINAL_FIREPLACE_OPENING,_LATER_CHIMNEY_AND_SMALL_WINDOW_TO_LEFT_OF_FIREPLACE_(4_x_5_negative)_-_Thomas_Jefferson_Walling_Log_Cabin,_HABS_TEX,201-HEN,1-5.tif",
+  "from": "Wikimedia Commons",
+  "hash": "94d2808081818181"
+ },
+ "n-giving": {
+  "src": "assets/photos/n-giving.webp",
+  "uid": "commons:79316542",
+  "by": "Alexander Samoilenko, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:In_the_life_of_every_princess_Fiona_sometime_autumn_will_come.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "c292f1f3f1f1d280"
+ },
+ "c-sky": {
+  "src": "assets/photos/c-sky.webp",
+  "uid": "commons:32426239",
+  "by": "David Berkowitz from New York, NY, USA, CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Willis_Tower_-_Skydeck_Chicago.jpg",
+  "from": "Wikimedia Commons",
+  "hash": "8ea4c4cab2c4d393"
+ },
  "_pools": {
   "Park": [],
   "Nature preserve": [
@@ -935,7 +1551,56 @@
     "hash": "7269cfae3a78777"
    }
   ],
-  "Public art": [],
+  "Public art": [
+   {
+    "src": "assets/photos/pool-public-art-1.webp",
+    "uid": "commons:7792223",
+    "by": "Bossletpublicart, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Eberhard_Bosslet_sculpture_art_in_public_RohdeCan_Inselwachstum_2008.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c1199c945484d8e0"
+   },
+   {
+    "src": "assets/photos/pool-public-art-2.webp",
+    "uid": "commons:140658265",
+    "by": "Redmond O'Brien, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Public_Art_Sculpture_on_bank_of_Bride_River_-_geograph.org.uk_-_5719621.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "6dfafe66e6c2e4eb"
+   },
+   {
+    "src": "assets/photos/pool-public-art-3.webp",
+    "uid": "commons:6905511",
+    "by": "teofilo, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Public_Art_sculpture_COSPGS.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "1262666b6ae2e3e5"
+   },
+   {
+    "src": "assets/photos/pool-public-art-4.webp",
+    "uid": "commons:7792152",
+    "by": "Bossletpublicart, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Eberhard_Bosslet_sculpture_art_in_public_RohdeCan_Inselwachstum_2008_architektur.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "a89bb1e30d7cfefa"
+   },
+   {
+    "src": "assets/photos/pool-public-art-5.webp",
+    "uid": "commons:171499075",
+    "by": "Eric Jones, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Public_Art_Sculpture_%27Global_Journeys%27_on_Newcastle%27s_Central_Promenade_-_geograph.org.uk_-_8005817.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "3bb8f478b03333d8"
+   },
+   {
+    "src": "assets/photos/pool-public-art-6.webp",
+    "uid": "commons:14528249",
+    "by": "Moondyne, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Public_art-Islamic_sculpture,_Bayswater,_Western_Australia.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "9c1450d15c1eecad"
+   }
+  ],
   "Historic site": [
    {
     "src": "assets/photos/pool-historic-site-1.webp",
@@ -987,8 +1652,106 @@
    }
   ],
   "Beach": [],
-  "Waterfall": [],
-  "Scenic view": [],
+  "Waterfall": [
+   {
+    "src": "assets/photos/pool-waterfall-1.webp",
+    "uid": "commons:116866549",
+    "by": "Annie Gavin, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Rocky_Glen_Waterfall_at_Waterfall_Glen_Forest_Preserve_(03).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "fc3830933cd8bc2c"
+   },
+   {
+    "src": "assets/photos/pool-waterfall-2.webp",
+    "uid": "commons:116866543",
+    "by": "Annie Gavin, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Rocky_Glen_Waterfall_at_Waterfall_Glen_Forest_Preserve_(02).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "7058e2ed6908888"
+   },
+   {
+    "src": "assets/photos/pool-waterfall-3.webp",
+    "uid": "commons:116866541",
+    "by": "Annie Gavin, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Rocky_Glen_Waterfall_at_Waterfall_Glen_Forest_Preserve_(01).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "5011c5e95919189"
+   },
+   {
+    "src": "assets/photos/pool-waterfall-4.webp",
+    "uid": "commons:195535798",
+    "by": "Sunia Marndi, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Waterfall,forest,heron_in_the_botanical_garden,_Hyderabad.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c7c381185ac88000"
+   },
+   {
+    "src": "assets/photos/pool-waterfall-5.webp",
+    "uid": "commons:160006690",
+    "by": "Tony Webster, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Waterfall_at_Na_Pali-Kona_Forest_Reserve_-_Kauai_Hawaii.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "bafbde59494f1e9f"
+   },
+   {
+    "src": "assets/photos/pool-waterfall-6.webp",
+    "uid": "commons:58973967",
+    "by": "LithiumFlash, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pisgah_National_Forest_(waterfall).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c5e1f0d8e3e3e1f0"
+   }
+  ],
+  "Scenic view": [
+   {
+    "src": "assets/photos/pool-scenic-view-1.webp",
+    "uid": "commons:42497126",
+    "by": "Analogue Kid at English Wikipedia, CC BY 2.5",
+    "link": "https://commons.wikimedia.org/wiki/File:Scenic_View_1.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "23230393c6dcfeff"
+   },
+   {
+    "src": "assets/photos/pool-scenic-view-2.webp",
+    "uid": "commons:139124418",
+    "by": "Larry D. Moore, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Overlook_View_Hill_Country_SNA_Texas_2023.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2262c2587dffffbf"
+   },
+   {
+    "src": "assets/photos/pool-scenic-view-3.webp",
+    "uid": "commons:45279817",
+    "by": "Brian MacIntosh, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Scenic_Overlook,_Council_Bluffs,_IA.JPG",
+    "from": "Wikimedia Commons",
+    "hash": "c10001d8f0c060f0"
+   },
+   {
+    "src": "assets/photos/pool-scenic-view-4.webp",
+    "uid": "commons:120632812",
+    "by": "Larry D. Moore, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:View_from_Scenic_Overlook_Buescher_State_Park_Texas_2022.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "d4d05171760880b0"
+   },
+   {
+    "src": "assets/photos/pool-scenic-view-5.webp",
+    "uid": "commons:112427500",
+    "by": "Larry D. Moore, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Lost_Maples_Scenic_Overlook_2021.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "6c75615cf0cae1f1"
+   },
+   {
+    "src": "assets/photos/pool-scenic-view-6.webp",
+    "uid": "commons:64343759",
+    "by": "PumpkinSky, CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Rockfish_Gap_Scenic_Overlook,_I-64_East_looking_south_4_LR.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "89c9f1e1f08086a4"
+   }
+  ],
   "Market": [
    {
     "src": "assets/photos/pool-market-1.webp",
@@ -1143,12 +1906,110 @@
   ],
   "Zoo": [],
   "Aquarium": [],
-  "Theatre": [],
+  "Theatre": [
+   {
+    "src": "assets/photos/pool-theatre-1.webp",
+    "uid": "commons:123102527",
+    "by": "Adrian Tync, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Katowice_Silesian_Theatre_auditorium_2022.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f8d4cce8e8ccd471"
+   },
+   {
+    "src": "assets/photos/pool-theatre-2.webp",
+    "uid": "commons:1268409",
+    "by": "Cervin Robinson, photographer., Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Chicago_Auditorium_Building,_theatre_detail.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "fbc8dea8add6c48c"
+   },
+   {
+    "src": "assets/photos/pool-theatre-3.webp",
+    "uid": "commons:83871102",
+    "by": "Jack1956, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Camberley_Theatre_auditorium_2019.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2103326113138360"
+   },
+   {
+    "src": "assets/photos/pool-theatre-4.webp",
+    "uid": "commons:132671325",
+    "by": "Saul Vielmetti, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Redford_Theatre_auditorium_2.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "d0d2f3c1c0c1c898"
+   },
+   {
+    "src": "assets/photos/pool-theatre-5.webp",
+    "uid": "commons:132671326",
+    "by": "Saul Vielmetti, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Redford_Theatre_auditorium_1.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "7558f8fef6be9830"
+   },
+   {
+    "src": "assets/photos/pool-theatre-6.webp",
+    "uid": "commons:164055471",
+    "by": "SecretName101, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:DNC_IMG_5618_Congress_Plaza_Hotel_seen_from_outside_Auditorium_Theatre_entrance.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "36262929fbcd8f94"
+   }
+  ],
   "Cinema": [],
   "Planetarium": [],
   "Bowling": [],
   "Mini golf": [],
-  "Escape room": [],
+  "Escape room": [
+   {
+    "src": "assets/photos/pool-escape-room-1.webp",
+    "uid": "commons:47724985",
+    "by": "SparkFun Electronics from Boulder, USA, CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Conundrum_Escape_Room.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "72e2f2f0e3e2e2e2"
+   },
+   {
+    "src": "assets/photos/pool-escape-room-2.webp",
+    "uid": "commons:49857186",
+    "by": "Airman 1st Class Tryphena Mayhugh, Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:86th_FSS_unveils_Port_Royal_Mystery_Escape_Room_160621-F-ZC075-098.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "507a3129ccfc6464"
+   },
+   {
+    "src": "assets/photos/pool-escape-room-3.webp",
+    "uid": "commons:81614877",
+    "by": "Hudson Bloom, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Escape_Quest_-_The_Black_Widow_1.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f8d8e2e8d8a8bc38"
+   },
+   {
+    "src": "assets/photos/pool-escape-room-4.webp",
+    "uid": "commons:72105498",
+    "by": "Dumas1897, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Escaperoom.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "31b3a20c4d1111ca"
+   },
+   {
+    "src": "assets/photos/pool-escape-room-5.webp",
+    "uid": "commons:158662585",
+    "by": "Stephen Craven, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Escape_room,_Meltham_Road,_Lockwood_-_geograph.org.uk_-_7294378.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "ec3d5d5b11d4dd4"
+   },
+   {
+    "src": "assets/photos/pool-escape-room-6.webp",
+    "uid": "commons:76010735",
+    "by": "ORpretom, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tulleys_Farm_Outfitter_Escape_Room.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "78658c1d194d4f4f"
+   }
+  ],
   "Arcade": [
    {
     "src": "assets/photos/pool-arcade-1.webp",
@@ -1201,11 +2062,183 @@
   ],
   "Ice skating": [],
   "Winery": [],
-  "Brewery": [],
-  "Distillery": [],
-  "Ice cream": [],
+  "Brewery": [
+   {
+    "src": "assets/photos/pool-brewery-1.webp",
+    "uid": "commons:149031079",
+    "by": "Larry D. Moore, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Taproom_Spoetzl_Brewery_Shiner_Texas_2024.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "6020135343691233"
+   },
+   {
+    "src": "assets/photos/pool-brewery-2.webp",
+    "uid": "commons:193074587",
+    "by": "Andy Li, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:At_the_counter_of_Beak_Brewery_Taproom_2026-05-29.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "4103040529789b19"
+   },
+   {
+    "src": "assets/photos/pool-brewery-3.webp",
+    "uid": "commons:197387416",
+    "by": "Dave Pickersgill, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Lost_Cause_Brewery_and_Taproom_-_geograph.org.uk_-_8360915.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "3d3f6faf1726b1d0"
+   },
+   {
+    "src": "assets/photos/pool-brewery-4.webp",
+    "uid": "commons:158762676",
+    "by": "Stephen Craven, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Horsforth_Brewery_Taproom_-_geograph.org.uk_-_7304886.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "84480e8b39310327"
+   },
+   {
+    "src": "assets/photos/pool-brewery-5.webp",
+    "uid": "commons:182504016",
+    "by": "N Chadwick, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Stroud_Brewery_%5E_Taproom_-_geograph.org.uk_-_8218919.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c8f82ee4e1c1c1c0"
+   },
+   {
+    "src": "assets/photos/pool-brewery-6.webp",
+    "uid": "commons:175667846",
+    "by": "Ewan-M, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Battersea_Brewery_Taproom,_Battersea,_SW11.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "d18349cd454b2d23"
+   }
+  ],
+  "Distillery": [
+   {
+    "src": "assets/photos/pool-distillery-1.webp",
+    "uid": "commons:109947941",
+    "by": "Jpbowen, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Barrels,_The_Oxford_Artisan_Distillery_-_DSC03527.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2d6c676783959d9e"
+   },
+   {
+    "src": "assets/photos/pool-distillery-2.webp",
+    "uid": "commons:199836875",
+    "by": "Gogerr, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Whisky_maturation_in_barrels_at_the_Forty_Creek_Distillery_6.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2e310f2d2d2d2f25"
+   },
+   {
+    "src": "assets/photos/pool-distillery-3.webp",
+    "uid": "commons:199836908",
+    "by": "Gogerr, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Whisky_maturation_in_barrels_at_the_Forty_Creek_Distillery_7.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "6173733a2ab49e64"
+   },
+   {
+    "src": "assets/photos/pool-distillery-4.webp",
+    "uid": "commons:199836874",
+    "by": "Gogerr, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Whisky_maturation_in_barrels_at_the_Forty_Creek_Distillery_5.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "98a0c05232301d4e"
+   },
+   {
+    "src": "assets/photos/pool-distillery-5.webp",
+    "uid": "commons:199836871",
+    "by": "Gogerr, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Whisky_maturation_in_barrels_at_the_Forty_Creek_Distillery_2.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "656619c504061605"
+   },
+   {
+    "src": "assets/photos/pool-distillery-6.webp",
+    "uid": "commons:199836873",
+    "by": "Gogerr, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Whisky_maturation_in_barrels_at_the_Forty_Creek_Distillery_4.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "d0c0c6b9b31c0c0e"
+   }
+  ],
+  "Ice cream": [
+   {
+    "src": "assets/photos/pool-ice-cream-1.webp",
+    "uid": "commons:101286199",
+    "by": "Peachyeung316, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:A_cup_of_three_ice_cream_in_Victoria_Peak_Hong_Kong.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "87b5e6feb9e96f5f"
+   },
+   {
+    "src": "assets/photos/pool-ice-cream-2.webp",
+    "uid": "commons:88494704",
+    "by": "W.carter, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "3034f8da1b190900"
+   },
+   {
+    "src": "assets/photos/pool-ice-cream-3.webp",
+    "uid": "commons:164572744",
+    "by": "Andy Li, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Brighton_Beach_Hut_(ice_cream_shop)_2025-05-02.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "3e0666426af9fdf"
+   },
+   {
+    "src": "assets/photos/pool-ice-cream-4.webp",
+    "uid": "commons:172903867",
+    "by": "Harrison Keely, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:A_Kilwins_Chocolates_and_ice_cream_shop_interior_in_Highlands,_North_Carolina_01.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "6e73a6e2d2ea1994"
+   },
+   {
+    "src": "assets/photos/pool-ice-cream-5.webp",
+    "uid": "commons:172903869",
+    "by": "Harrison Keely, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:A_Kilwins_Chocolates_and_ice_cream_shop_interior_in_Highlands,_North_Carolina_03.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c696fa6c4aa3b48a"
+   },
+   {
+    "src": "assets/photos/pool-ice-cream-6.webp",
+    "uid": "commons:172903872",
+    "by": "Harrison Keely, CC BY 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:A_Kilwins_Chocolates_and_ice_cream_shop_interior_in_Highlands,_North_Carolina_04.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "dc009888f5e5ea66"
+   }
+  ],
   "Amusement park": [],
-  "Bookshop": [],
+  "Bookshop": [
+   {
+    "src": "assets/photos/pool-bookshop-1.webp",
+    "uid": "commons:58589190",
+    "by": "Acebarry, CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Strand_Bookstore_shelves.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "d898ac9ce474fdf0"
+   },
+   {
+    "src": "assets/photos/pool-bookshop-2.webp",
+    "uid": "commons:133549927",
+    "by": "Skyfaller, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Empty_shelves_inside_Borders.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "f070d098567e6d67"
+   },
+   {
+    "src": "assets/photos/pool-bookshop-3.webp",
+    "uid": "commons:151663257",
+    "by": "Angga Roeswanuari, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mentari_Bookstore_Puri.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "c372330a181c54d2"
+   }
+  ],
   "Record shop": [],
   "Antiques": [
    {
@@ -1311,7 +2344,56 @@
   "ev-comedy": [],
   "ev-yoga": [],
   "ev-sound": [],
-  "ev-market": [],
+  "ev-market": [
+   {
+    "src": "assets/photos/pool-ev-market-1.webp",
+    "uid": "commons:126987878",
+    "by": "Eric Jones, CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Craft_stalls_of_St_George%27s_Indoor_Market,_Belfast_-_geograph.org.uk_-_4184521.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "b393d3e7e7cede3e"
+   },
+   {
+    "src": "assets/photos/pool-ev-market-2.webp",
+    "uid": "commons:40971574",
+    "by": "Ramblersen, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Hundested_-_indoor_crafts_market.JPG",
+    "from": "Wikimedia Commons",
+    "hash": "110d5d3228cfc985"
+   },
+   {
+    "src": "assets/photos/pool-ev-market-3.webp",
+    "uid": "commons:189601826",
+    "by": "PattayaPatrol, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:DFC_2582_A_bustling_night_market_filled_with_vendors_and_shoppers_under_strings_of_lights_and_fabric_canopies.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "5078b2b2b0dcb423"
+   },
+   {
+    "src": "assets/photos/pool-ev-market-4.webp",
+    "uid": "commons:189034489",
+    "by": "PattayaPatrol, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:DFC_4162_A_bustling_outdoor_market_stall_displays_an_array_of_handcrafted_metal_trinkets_and_keepsakes_as_a_shopper_examines_items_under_soft_evening_lights.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "b4b0b0f268643432"
+   },
+   {
+    "src": "assets/photos/pool-ev-market-5.webp",
+    "uid": "commons:34961402",
+    "by": "Biswarup Ganguly, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Photo_Video_Expo_-_Image_Craft_-_Netaji_Indoor_Stadium_-_Kolkata_2014-08-25_7506.JPG",
+    "from": "Wikimedia Commons",
+    "hash": "b6949c4c4acae671"
+   },
+   {
+    "src": "assets/photos/pool-ev-market-6.webp",
+    "uid": "commons:34961186",
+    "by": "Biswarup Ganguly, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Photo_Video_Expo_-_Image_Craft_-_Netaji_Indoor_Stadium_-_Kolkata_2014-08-25_7502.JPG",
+    "from": "Wikimedia Commons",
+    "hash": "e3e2cb56b3dd3677"
+   }
+  ],
   "ev-game": [
    {
     "src": "assets/photos/pool-ev-game-1.webp",
@@ -1338,7 +2420,56 @@
     "hash": "f8c0c0681cd4cece"
    }
   ],
-  "ev-art": [],
+  "ev-art": [
+   {
+    "src": "assets/photos/pool-ev-art-1.webp",
+    "uid": "commons:177219354",
+    "by": "Titasrdjana, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:35_godina_Art_radionice_Lazareti_03.jpg",
+    "from": "Wikimedia Commons",
+    "hash": "b3abe8b0e4e27038"
+   },
+   {
+    "src": "assets/photos/pool-ev-art-2.webp",
+    "uid": "commons:78010637",
+    "by": "Armineaghayan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Art%2BFeminism_edit-a-thon_and_Wikidata_workshop_at_Mrgavan_Wikiclub_(17).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "97d7f3e16de763cb"
+   },
+   {
+    "src": "assets/photos/pool-ev-art-3.webp",
+    "uid": "commons:78010620",
+    "by": "Armineaghayan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Art%2BFeminism_edit-a-thon_and_Wikidata_workshop_at_Mrgavan_Wikiclub_(8).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "8c8c8e31f1f9f9f0"
+   },
+   {
+    "src": "assets/photos/pool-ev-art-4.webp",
+    "uid": "commons:78010625",
+    "by": "Armineaghayan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Art%2BFeminism_edit-a-thon_and_Wikidata_workshop_at_Mrgavan_Wikiclub_(11).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "7262636b5b547470"
+   },
+   {
+    "src": "assets/photos/pool-ev-art-5.webp",
+    "uid": "commons:78010634",
+    "by": "Armineaghayan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Art%2BFeminism_edit-a-thon_and_Wikidata_workshop_at_Mrgavan_Wikiclub_(16).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "2131080101040603"
+   },
+   {
+    "src": "assets/photos/pool-ev-art-6.webp",
+    "uid": "commons:78010623",
+    "by": "Armineaghayan, CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Art%2BFeminism_edit-a-thon_and_Wikidata_workshop_at_Mrgavan_Wikiclub_(12).jpg",
+    "from": "Wikimedia Commons",
+    "hash": "3ea325656d9d9efa"
+   }
+  ],
   "ev-food": [],
   "ev-other": []
  }
