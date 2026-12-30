@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-30T01:53:01Z",
+ "updated": "2026-12-30T18:27:16Z",
  "events": [
-  {
-   "id": "db-2026-12-29-11",
-   "title": "Tuesday Trivia with Oliver",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "venue": "Sturdy Shelter Brewing, 10 S Shumway Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/tuesday-trivia-w-oliver-2/2026-12-29/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar."
-  },
-  {
-   "id": "db-2026-12-29-12",
-   "title": "Sound Healing Health Series",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "venue": "Light of the World Yoga, 11 N Batavia Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/sound-healing-health-series-boosting-the-immune-system/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 30,
-   "high": 30,
-   "priceText": "$30 per person"
-  },
   {
    "id": "db-2026-12-30-13",
    "title": "Side Project and Nicki Neal: Evergreen",
