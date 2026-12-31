@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-31T01:43:13Z",
+ "updated": "2026-12-31T18:44:46Z",
  "events": [
-  {
-   "id": "db-2026-12-30-13",
-   "title": "Side Project and Nicki Neal: Evergreen",
-   "date": "2026-12-30",
-   "time": "18:00",
-   "venue": "Sturdy Shelter Brewing, 10 S Shumway Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/side-project-and-nicki-nealevergreen/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar."
-  },
-  {
-   "id": "db-2026-12-30-14",
-   "title": "Reiki Infused Late Night Sound Healing",
-   "date": "2026-12-30",
-   "time": "20:00",
-   "venue": "Light of the World Yoga, 11 N Batavia Ave",
-   "town": "Batavia",
-   "url": "https://downtownbatavia.com/event/reiki-infused-late-night-vibrational-sound-healing-for-better-sleep-11/",
-   "source": "downtown",
-   "desc": "Listed on the Batavia MainStreet calendar.",
-   "low": 20,
-   "high": 20,
-   "priceText": "$20 per person"
-  },
   {
    "id": "ev-4cf7b90a733f",
    "title": "Basketball Open Gym during Winter Break",
